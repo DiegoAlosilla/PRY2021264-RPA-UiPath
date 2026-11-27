@@ -23,7 +23,7 @@ Las versiones de actividades se restauran desde `project.json`. Excel **2.12.3**
 
 ## 3. Prepara los archivos de Input
 
-La carpeta activa es **`Input/`**, junto a `project.json`. Viene preparada con el ejemplo de Angular. Para probar React o restaurar un ejemplo, copia los tres archivos de **`Ejemplos/React/`** o **`Ejemplos/Angular/`** a `Input/`, reemplazando los archivos activos.
+La carpeta activa es **`Input/`**, junto a `project.json`. Viene preparada con la demostración corta de Angular. Para ejecutar el recorrido completo de una plataforma, copia los tres archivos de **`Ejemplos/React/`** o **`Ejemplos/Angular/`** a `Input/`, reemplazando los archivos activos.
 
 | Archivo | Para qué sirve |
 | --- | --- |
@@ -32,6 +32,12 @@ La carpeta activa es **`Input/`**, junto a `project.json`. Viene preparada con e
 | `Importacion.xlsx` | Archivo de ejemplo que se selecciona en el formulario web. El valor de `archivo_importacion` indica su nombre. Puedes usar otros archivos dentro de `Input/` si la web los acepta y los referencias desde **DATA**. Solo se requiere al ejecutar una carga. |
 
 El ejemplo de **Angular** registra una cuenta de ensayo. Si lo repites, usa un correo sintético nuevo y cambia el identificador `session` de la URL para empezar con otra sesión. El ejemplo de **React** entra con la cuenta sintética ya preparada en `Datos.xlsx`. Conserva la URL de ese ejemplo para abrir su sesión de ensayo. Usa los tres archivos de una sola carpeta, porque el archivo de Angular lleva **type** y el de React lleva **color**.
+
+### Criterios de los ejemplos
+
+Cada Automatizacion.xlsx de Ejemplos/Angular y Ejemplos/React contiene 40 criterios de aceptación. La columna I (Historia de Usuario) identifica el criterio con un nombre descriptivo. Sus filas consecutivas detallan las acciones en orden y la columna J indica el resultado esperado. La última fila de cada criterio marca la captura.
+
+Copia también el Datos.xlsx del mismo ejemplo porque sus valores son los que referencian los pasos. Las verificaciones de catálogo vacío e importación se prepararon en sesiones de ensayo con el catálogo vacío. Para repetirlas, usa una sesión limpia en Angular o una cuenta de prueba con catálogo vacío en React.
 
 ### Lo que muestra el QA en Excel
 
@@ -64,6 +70,6 @@ En **`Output/<fecha-hora-id>/`** encontrarás **`Automatizacion.docx`** y, al fi
 
 ## Validación técnica
 
-El 26 de noviembre de 2026 se ejecutaron los ejemplos de Angular y React con UiPath. Ambos completaron el acceso, cargaron los dos productos de `Importacion.xlsx` y generaron Word y PDF.
+El 26 de noviembre de 2026 se ejecutaron las demostraciones iniciales de Angular y React con UiPath. Ambos completaron el acceso, cargaron los dos productos de `Importacion.xlsx` y generaron Word y PDF.
 
 También se abrió el mismo proyecto en Studio contra un formulario local distinto. Se cambiaron `Automatizacion.xlsx` y `Datos.xlsx`. El robot usó un XPath con índice para escribir en el segundo campo, pulsó el botón indicado por ID y capturó la confirmación en el informe de `Output`.
