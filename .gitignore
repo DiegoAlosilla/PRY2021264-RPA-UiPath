@@ -1,0 +1,11 @@
+.project/
+.local/
+.settings/
+.screenshots/
+.templates/
+*.uiproj
+*.nupkg
+*.inspect.ndjson
+~$*
+Output/*
+!Output/.gitkeep

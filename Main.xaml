@@ -1,0 +1,1315 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Activity xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:p="http://schemas.uipath.com/workflow/activities/word" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:sc="clr-namespace:System.ComponentModel;assembly=System.ComponentModel.TypeConverter" xmlns:sc1="clr-namespace:System.Collections;assembly=System.Private.CoreLib" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" mc:Ignorable="sap sap2010" x:Class="Main" sap2010:ExpressionActivityEditor.ExpressionActivityEditor="C#" sap:VirtualizedContainerService.HintSize="1794,581" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1">
+  <TextExpression.NamespacesForImplementation>
+    <scg:List x:TypeArguments="x:String" Capacity="94">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Text</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>System.Activities.DynamicUpdate</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Runtime.InteropServices</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Word</x:String>
+      <x:String>UiPath.Word.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.Core.Activities.Orchestrator</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+    </scg:List>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="44">
+      <AssemblyReference>Microsoft.Bcl.AsyncInterfaces</AssemblyReference>
+      <AssemblyReference>Microsoft.CSharp</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Composition</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel.Activities</AssemblyReference>
+      <AssemblyReference>System.ValueTuple</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Word</AssemblyReference>
+      <AssemblyReference>UiPath.Word.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap:VirtualizedContainerService.HintSize="1281,1072" sap2010:WorkflowViewState.IdRef="Sequence_32">
+    <Sequence.Variables><Variable x:TypeArguments="x:String" Name="workingFolder"/></Sequence.Variables><sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="538,1049" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <TryCatch.Try>
+        <Sequence DisplayName="Intentar" sap:VirtualizedContainerService.HintSize="536,587" sap2010:WorkflowViewState.IdRef="Sequence_30">
+          <Sequence.Variables><Variable x:TypeArguments="x:String" Name="projectFolder"/><Variable x:TypeArguments="x:String" Name="inputFolder"/><Variable x:TypeArguments="x:String" Name="runFolder"/><Variable x:TypeArguments="x:String" Name="wordPath"/><Variable x:TypeArguments="x:String" Name="pdfPath"/></Sequence.Variables><sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <Sequence DisplayName="Resolver Input y preparar Output"><Assign><Assign.To><OutArgument x:TypeArguments="x:String"><CSharpReference x:TypeArguments="x:String">projectFolder</CSharpReference></OutArgument></Assign.To><Assign.Value><InArgument x:TypeArguments="x:String"><CSharpValue x:TypeArguments="x:String">System.Environment.CurrentDirectory</CSharpValue></InArgument></Assign.Value></Assign><Assign><Assign.To><OutArgument x:TypeArguments="x:String"><CSharpReference x:TypeArguments="x:String">inputFolder</CSharpReference></OutArgument></Assign.To><Assign.Value><InArgument x:TypeArguments="x:String"><CSharpValue x:TypeArguments="x:String">System.IO.Path.Combine(projectFolder, "Input")</CSharpValue></InArgument></Assign.Value></Assign><If><If.Condition><InArgument x:TypeArguments="x:Boolean"><CSharpValue x:TypeArguments="x:Boolean">!System.IO.File.Exists(System.IO.Path.Combine(inputFolder, "Automatizacion.xlsx")) || !System.IO.File.Exists(System.IO.Path.Combine(inputFolder, "Datos.xlsx"))</CSharpValue></InArgument></If.Condition><If.Then><Throw><Throw.Exception><InArgument x:TypeArguments="s:Exception"><CSharpValue x:TypeArguments="s:Exception">new System.IO.InvalidDataException("Busque Input/Automatizacion.xlsx e Input/Datos.xlsx en la carpeta del proyecto: " + projectFolder)</CSharpValue></InArgument></Throw.Exception></Throw></If.Then></If><Assign><Assign.To><OutArgument x:TypeArguments="x:String"><CSharpReference x:TypeArguments="x:String">runFolder</CSharpReference></OutArgument></Assign.To><Assign.Value><InArgument x:TypeArguments="x:String"><CSharpValue x:TypeArguments="x:String">System.IO.Directory.CreateDirectory(System.IO.Path.Combine(projectFolder, "Output", System.DateTime.Now.ToString("yyyyMMdd-HHmmss-fff") + "-" + System.Guid.NewGuid().ToString("N").Substring(0, 6))).FullName</CSharpValue></InArgument></Assign.Value></Assign><Assign><Assign.To><OutArgument x:TypeArguments="x:String"><CSharpReference x:TypeArguments="x:String">workingFolder</CSharpReference></OutArgument></Assign.To><Assign.Value><InArgument x:TypeArguments="x:String"><CSharpValue x:TypeArguments="x:String">System.IO.Directory.CreateDirectory(System.IO.Path.Combine(System.IO.Path.GetTempPath(), "RPAQAExcel", System.IO.Path.GetFileName(runFolder))).FullName</CSharpValue></InArgument></Assign.Value></Assign><Assign><Assign.To><OutArgument x:TypeArguments="x:String"><CSharpReference x:TypeArguments="x:String">wordPath</CSharpReference></OutArgument></Assign.To><Assign.Value><InArgument x:TypeArguments="x:String"><CSharpValue x:TypeArguments="x:String">System.IO.Path.Combine(runFolder, "Automatizacion.docx")</CSharpValue></InArgument></Assign.Value></Assign><Assign><Assign.To><OutArgument x:TypeArguments="x:String"><CSharpReference x:TypeArguments="x:String">pdfPath</CSharpReference></OutArgument></Assign.To><Assign.Value><InArgument x:TypeArguments="x:String"><CSharpValue x:TypeArguments="x:String">System.IO.Path.Combine(runFolder, "Automatizacion.pdf")</CSharpValue></InArgument></Assign.Value></Assign><ui:InvokeCode Language="CSharp" DisplayName="Copiar los Excel a nombres exclusivos de la ejecución" Code="foreach (string name in new[] { &quot;Automatizacion.xlsx&quot;, &quot;Datos.xlsx&quot; }) System.IO.File.Copy(System.IO.Path.Combine(inputs, name), System.IO.Path.Combine(working, System.IO.Path.GetFileName(working) + &quot;-&quot; + name));"><ui:InvokeCode.Arguments><InArgument x:TypeArguments="x:String" x:Key="inputs"><CSharpValue x:TypeArguments="x:String">inputFolder</CSharpValue></InArgument><InArgument x:TypeArguments="x:String" x:Key="working"><CSharpValue x:TypeArguments="x:String">workingFolder</CSharpValue></InArgument></ui:InvokeCode.Arguments></ui:InvokeCode></Sequence><Sequence sap:VirtualizedContainerService.HintSize="962,6447" sap2010:WorkflowViewState.IdRef="Sequence_29">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:LogMessage DisplayName="Registro del robot" Level="Info"><ui:LogMessage.Message><InArgument x:TypeArguments="x:Object"><CSharpValue x:TypeArguments="x:Object">"RPA_EXCEL RUN_STARTED " + System.DateTime.UtcNow.ToString("o") + " Output=" + runFolder</CSharpValue></InArgument></ui:LogMessage.Message></ui:LogMessage><p:WordApplicationScope DisplayName="Word Application Scope" sap:VirtualizedContainerService.HintSize="928,404" sap2010:WorkflowViewState.IdRef="WordApplicationScope_3">
+              <p:WordApplicationScope.Body>
+                <ActivityAction x:TypeArguments="ui:WordDocument">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="ui:WordDocument" Name="WordDocumentScope"/>
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="468,262" sap2010:WorkflowViewState.IdRef="Sequence_45">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <p:WordSaveAs DisplayName="Save Document As" sap:VirtualizedContainerService.HintSize="434,198" sap2010:WorkflowViewState.IdRef="WordSaveAs_1"><p:WordSaveAs.FilePath><InArgument x:TypeArguments="x:String"><CSharpValue x:TypeArguments="x:String">wordPath</CSharpValue></InArgument></p:WordSaveAs.FilePath></p:WordSaveAs>
+                  </Sequence>
+                </ActivityAction>
+              </p:WordApplicationScope.Body>
+            <p:WordApplicationScope.FilePath><InArgument x:TypeArguments="x:String"><CSharpValue x:TypeArguments="x:String">System.IO.Path.Combine(projectFolder, "Recursos", "Plantilla.docx")</CSharpValue></InArgument></p:WordApplicationScope.FilePath></p:WordApplicationScope>
+            <Sequence sap:VirtualizedContainerService.HintSize="928,5983" sap2010:WorkflowViewState.IdRef="Sequence_2">
+              <Sequence.Variables>
+                <Variable x:TypeArguments="scg:Dictionary(x:String, x:String)" Name="DictionaryData">
+                  <Variable.Default>
+                    <CSharpValue x:TypeArguments="scg:Dictionary(x:String, x:String)" sap2010:WorkflowViewState.IdRef="CSharpValue`1_19">new Dictionary&lt;String, String&gt;()</CSharpValue>
+                  </Variable.Default>
+                </Variable>
+                <Variable x:TypeArguments="scg:Dictionary(x:String, x:String)" Name="DictionaryURL">
+                  <Variable.Default>
+                    <CSharpValue x:TypeArguments="scg:Dictionary(x:String, x:String)" sap2010:WorkflowViewState.IdRef="CSharpValue`1_29">new Dictionary&lt;String, String&gt;()</CSharpValue>
+                  </Variable.Default>
+                </Variable>
+                <Variable x:TypeArguments="x:String" Default="" Name="varURL"/>
+              </Sequence.Variables>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="894,5900" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1">
+                <ueab:ExcelProcessScopeX.Body>
+                  <ActivityAction x:TypeArguments="ui:IExcelProcess">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag"/>
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="860,5790" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="826,1172" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None">
+                        <ueab:ExcelApplicationCard.Body>
+                          <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                            <ActivityAction.Argument>
+                              <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel"/>
+                            </ActivityAction.Argument>
+                            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="518,863" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ueab:ReadRangeX SaveTo="{x:Null}" DisplayName="Read Range" sap:VirtualizedContainerService.HintSize="484,167" sap2010:WorkflowViewState.IdRef="ReadRangeX_1">
+                                <ueab:ReadRangeX.Range>
+                                  <InArgument x:TypeArguments="ue:IReadRangeRef">
+                                    <CSharpValue x:TypeArguments="ue:IReadRangeRef" sap2010:WorkflowViewState.IdRef="CSharpValue`1_125">Excel.Sheet["DATA"]</CSharpValue>
+                                  </InArgument>
+                                </ueab:ReadRangeX.Range>
+                              </ueab:ReadRangeX>
+                              <ueab:ExcelForEachRowX DisplayName="For Each Excel Row" EmptyRowBehavior="Stop" HasHeaders="True" sap:VirtualizedContainerService.HintSize="484,332" sap2010:WorkflowViewState.IdRef="ExcelForEachRowX_1" SaveAfterEachRow="False">
+                                <ueab:ExcelForEachRowX.Body>
+                                  <ActivityAction x:TypeArguments="ue:CurrentRowQuickHandle, x:Int32">
+                                    <ActivityAction.Argument1>
+                                      <DelegateInArgument x:TypeArguments="ue:CurrentRowQuickHandle" Name="CurrentRow"/>
+                                    </ActivityAction.Argument1>
+                                    <ActivityAction.Argument2>
+                                      <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex"/>
+                                    </ActivityAction.Argument2>
+                                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="304,152" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <Assign sap:VirtualizedContainerService.HintSize="262,60" sap2010:WorkflowViewState.IdRef="Assign_1">
+                                        <Assign.To>
+                                          <OutArgument x:TypeArguments="x:String">
+                                            <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_4">DictionaryData[CurrentRow.ByField["ID"].ToString()]</CSharpReference>
+                                          </OutArgument>
+                                        </Assign.To>
+                                        <Assign.Value>
+                                          <InArgument x:TypeArguments="x:String">
+                                            <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_21">CurrentRow.ByField["DATA"].ToString()</CSharpValue>
+                                          </InArgument>
+                                        </Assign.Value>
+                                      </Assign>
+                                    </Sequence>
+                                  </ActivityAction>
+                                </ueab:ExcelForEachRowX.Body>
+                                <ueab:ExcelForEachRowX.Range>
+                                  <InArgument x:TypeArguments="ue:IReadRangeRef">
+                                    <CSharpValue x:TypeArguments="ue:IReadRangeRef" sap2010:WorkflowViewState.IdRef="CSharpValue`1_128">Excel.Table["DATA"]</CSharpValue>
+                                  </InArgument>
+                                </ueab:ExcelForEachRowX.Range>
+                              </ueab:ExcelForEachRowX>
+                              <If sap:VirtualizedContainerService.HintSize="484,300" sap2010:WorkflowViewState.IdRef="If_10">
+                                <If.Condition>
+                                  <InArgument x:TypeArguments="x:Boolean">
+                                    <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_94">DictionaryData.Count == 0</CSharpValue>
+                                  </InArgument>
+                                </If.Condition>
+                                <If.Then>
+                                  <Sequence sap:VirtualizedContainerService.HintSize="242,114" sap2010:WorkflowViewState.IdRef="Sequence_39">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <Throw DisplayName="Throw" sap:VirtualizedContainerService.HintSize="200,22" sap2010:WorkflowViewState.IdRef="Throw_2">
+                                      <InArgument x:TypeArguments="s:Exception">
+                                        <CSharpValue x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="CSharpValue`1_95">new BusinessRuleException("No se ingresaron datos en la tabla datos");</CSharpValue>
+                                      </InArgument>
+                                    </Throw>
+                                  </Sequence>
+                                </If.Then>
+                                <If.Else>
+                                  <Sequence sap:VirtualizedContainerService.HintSize="200,83" sap2010:WorkflowViewState.IdRef="Sequence_40">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </Sequence>
+                                </If.Else>
+                              </If>
+                            </Sequence>
+                          </ActivityAction>
+                        </ueab:ExcelApplicationCard.Body>
+                      <ueab:ExcelApplicationCard.WorkbookPath><InArgument x:TypeArguments="x:String"><CSharpValue x:TypeArguments="x:String">System.IO.Path.Combine(workingFolder, System.IO.Path.GetFileName(workingFolder) + "-Datos.xlsx")</CSharpValue></InArgument></ueab:ExcelApplicationCard.WorkbookPath></ueab:ExcelApplicationCard>
+                      <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="826,944" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_3" ResizeWindow="None">
+                        <ueab:ExcelApplicationCard.Body>
+                          <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                            <ActivityAction.Argument>
+                              <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel"/>
+                            </ActivityAction.Argument>
+                            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="478,635" sap2010:WorkflowViewState.IdRef="Sequence_43">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ueab:ReadRangeX SaveTo="{x:Null}" DisplayName="Read Range" sap:VirtualizedContainerService.HintSize="444,207" sap2010:WorkflowViewState.IdRef="ReadRangeX_2">
+                                <ueab:ReadRangeX.Range>
+                                  <InArgument x:TypeArguments="ue:IReadRangeRef">
+                                    <CSharpValue x:TypeArguments="ue:IReadRangeRef" sap2010:WorkflowViewState.IdRef="CSharpValue`1_129">Excel.Table["URL"]</CSharpValue>
+                                  </InArgument>
+                                </ueab:ReadRangeX.Range>
+                              </ueab:ReadRangeX>
+                              <ueab:ExcelForEachRowX DisplayName="For Each Excel Row" EmptyRowBehavior="Stop" HasHeaders="True" sap:VirtualizedContainerService.HintSize="444,364" sap2010:WorkflowViewState.IdRef="ExcelForEachRowX_3" SaveAfterEachRow="False">
+                                <ueab:ExcelForEachRowX.Body>
+                                  <ActivityAction x:TypeArguments="ue:CurrentRowQuickHandle, x:Int32">
+                                    <ActivityAction.Argument1>
+                                      <DelegateInArgument x:TypeArguments="ue:CurrentRowQuickHandle" Name="CurrentRow"/>
+                                    </ActivityAction.Argument1>
+                                    <ActivityAction.Argument2>
+                                      <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex"/>
+                                    </ActivityAction.Argument2>
+                                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="304,152" sap2010:WorkflowViewState.IdRef="Sequence_44">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <Assign sap:VirtualizedContainerService.HintSize="262,60" sap2010:WorkflowViewState.IdRef="Assign_6">
+                                        <Assign.To>
+                                          <OutArgument x:TypeArguments="x:String">
+                                            <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_23">varURL</CSharpReference>
+                                          </OutArgument>
+                                        </Assign.To>
+                                        <Assign.Value>
+                                          <InArgument x:TypeArguments="x:String">
+                                            <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_101">CurrentRow.ByField["URL"].ToString()</CSharpValue>
+                                          </InArgument>
+                                        </Assign.Value>
+                                      </Assign>
+                                    </Sequence>
+                                  </ActivityAction>
+                                </ueab:ExcelForEachRowX.Body>
+                                <ueab:ExcelForEachRowX.Range>
+                                  <InArgument x:TypeArguments="ue:IReadRangeRef">
+                                    <CSharpValue x:TypeArguments="ue:IReadRangeRef" sap2010:WorkflowViewState.IdRef="CSharpValue`1_103">Excel.Sheet["URLs"]</CSharpValue>
+                                  </InArgument>
+                                </ueab:ExcelForEachRowX.Range>
+                              </ueab:ExcelForEachRowX>
+                            </Sequence>
+                          </ActivityAction>
+                        </ueab:ExcelApplicationCard.Body>
+                      <ueab:ExcelApplicationCard.WorkbookPath><InArgument x:TypeArguments="x:String"><CSharpValue x:TypeArguments="x:String">System.IO.Path.Combine(workingFolder, System.IO.Path.GetFileName(workingFolder) + "-Automatizacion.xlsx")</CSharpValue></InArgument></ueab:ExcelApplicationCard.WorkbookPath></ueab:ExcelApplicationCard>
+                      <If><If.Condition><InArgument x:TypeArguments="x:Boolean"><CSharpValue x:TypeArguments="x:Boolean">!System.Uri.IsWellFormedUriString(varURL, System.UriKind.Absolute) || !(varURL.StartsWith("https://", System.StringComparison.OrdinalIgnoreCase) || varURL.StartsWith("http://", System.StringComparison.OrdinalIgnoreCase))</CSharpValue></InArgument></If.Condition><If.Then><Throw><Throw.Exception><InArgument x:TypeArguments="s:Exception"><CSharpValue x:TypeArguments="s:Exception">new System.IO.InvalidDataException("URLs debe contener una URL HTTP o HTTPS.")</CSharpValue></InArgument></Throw.Exception></Throw></If.Then></If><uix:NApplicationCard WebDriverMode="{x:Null}" AttachMode="ByInstance" DisplayName="Abrir la web y ejecutar las filas de CARACTERISTICAS" sap:VirtualizedContainerService.HintSize="826,3610" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" ScopeGuid="5de70876-f321-4f8e-a7c9-19e0c9e28ce9" Version="V2" CloseMode="Never">
+                        <uix:NApplicationCard.Body>
+                          <ActivityAction x:TypeArguments="x:Object">
+                            <ActivityAction.Argument>
+                              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData"/>
+                            </ActivityAction.Argument>
+                            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="792,3361" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                              <Sequence.Variables><Variable x:TypeArguments="ui:Window" Name="chromeWindow"/></Sequence.Variables><sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Barra de'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="758,259" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="HardwareEvents" ScopeIdentifier="5de70876-f321-4f8e-a7c9-19e0c9e28ce9" Version="V1">
+                                <uix:NTypeInto.Target>
+                                  <uix:TargetAnchorable DesignTimeRectangle="150, 49, 608, 24" ElementType="InputBox" FriendlyName="'Barra de'" FullSelectorArgument="&lt;ctrl name='Nueva pestaña - Google Chrome' role='pane' /&gt;&lt;ctrl name='Google Chrome' role='pane' /&gt;&lt;ctrl name='Barra de direcciones y de búsqueda' role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Nueva pestaña - Google Chrome' role='pane' /&gt;&lt;ctrl name='Google Chrome' role='pane' /&gt;&lt;ctrl name='Barra de direcciones y de búsqueda' role='editable text' automationid='' /&gt;" Guid="a0e9f25d-038d-47dd-aa27-6074d26fcebf" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAmQAAAAcCAYAAADP/6M5AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADUSURBVHhe7dmxDYMwEIZRb4IjMi3zMJw7hyAECNqQv3nFk4u7AT75yjS3DgBATqmvdwcAIGcPsuH71vG2AADAjy3NtbbX5vghE2MAAP9zai8nSwCAMEEGABAmyAAAwgQZAECYIAMACBNkAABhggwAIEyQAQCECTIAgDBBBgAQJsgAAMIEGQBAmCADAAgTZAAAYYIMACBMkAEAhAkyAIAwQQYAECbIAADCBBkAQNgRZHW8DQEAeMipvfYgGy4DAAAesjTX2l4bJ0sAgLAyza0DAJDS+gc3aMrgnfsHggAAAABJRU5ErkJggg==" InformativeScreenshot="b46eb6f6404e28e282aef08a46dd667c.png" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Nueva pestaña - Google Chrome' /&gt;" SearchSteps="Selector, FuzzySelector, Image" Visibility="Interactive">
+                                    <uix:TargetAnchorable.Anchors>
+                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                        <uix:Target DesignTimeRectangle="118, 49, 32, 24" ElementType="Icon" FriendlyName="'graphic Ícono'" FullSelectorArgument="&lt;ctrl name='Nueva pestaña - Google Chrome' role='pane' /&gt;&lt;ctrl name='Google Chrome' role='pane' /&gt;&lt;ctrl name='Ícono de Búsqueda' role='graphic' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Nueva pestaña - Google Chrome' role='pane' /&gt;&lt;ctrl name='Google Chrome' role='pane' /&gt;&lt;ctrl name='Ícono de Búsqueda' role='graphic' automationid='' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACQAAAAcCAYAAAAJKR1YAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAO7SURBVFhHvZf9T1NnFMf7i7/oT/sL1KgBHWpMrNQKzoGIFNwUFQtZncFYZ3wDEjVKDBtMkSWayNRkGUSpBUtH1CHosqi/uKEkvoc3QUyI0UB5CRroC1C+9px6u0s5ajFrv8kn7b3nPM/93uee5z7P1WiX6SGxPG41dhytwonaYfxS544YoqH1Ww+hqLo7kHS4vBXG/WexIjkLi5clYl70IsyaPTcsTDJkyj2Dkmsuv5GyVqxM3SY2/L+ZSb+z5kw0tPNHe2BUNpiLxYZhw2eGfgOGsvadYiM/XXoFXcKmyQ0iBBtKM+71Fa8TxVffQvvVejExUmhi9atQZO/h0UncsEtMkkhN+wbWyip0dr6A2+1mnj/vhNVaCYNhndgmFDSmvDNsxlxUKyYEEz0/BjZbNT4lMhsV/aXYx8fQFNpesaEluiQxQQ2ZuXevkS847vHAWVOJgV0m9Bri4EjWY8CcheFqC8dIDXfvTtmUhszkljaIwWCUkfE6ujGw3QhHolZk8OAeziPRI5T6+hBsKN1cIgbVUM2Q6O77szP4wr0pKzBUdhYjTx9hpOkJhsrPoX9rOsZednGuoqnUFBuKSzGJQTVUE6TRR6XoS4+FY43OZ+Ixn5sgr/f9n/9ksVwU+5RgQ6HUD80m0lijFp7a6XBad/NxKOro6BD7lGBDc6NixKAamtak0dszMHpzGsb7rvOxooRjQ5PIt7s45nK5xD4l2NC86IViUE3A0K3pfkO99XysSDJ0oOozDS3SrhKDauilR3rzTwz6b36Bq09O8rGkwstuNnSy3n8T7e3tYp8SbEiXsFkMqqHpS3rQUoK19lTo7Bl46Gjmc2q1vfZiTbF/hO60jfG5CxcsYp8SbOjb7EIxqIamLskzNoItN3Kx1LYRersRpx9bcL+nyWeuBb832WG4+Bu+Pj6IneVOjI9zE6xNSRX7lGBDeb82isFglKnfM9wH43tTEsYrp9A96HdTURH6lCc0xy8P8tIRyipPywAtBySPdwSXntXB9PdB6P8w8mhl/pWH8uYaOEf9tdPQ4Fs6ohaIfX0Izfb8CjaUc/pfMSEYMqWM1MdEIzNVM4RGH5+En2t62dS6bQVikgTVFL2B6aVH05qg2UQFPJWaCca/Qcvczxu0E38OIzZho5gYKcQt7NL4NDE5EkzY5JsLbGyKCj3e8L3YIGwEb/IVvssp5c8geoQ/HKvH8sSMyY3DgPgZpEAfigXWLh4tIv98OzJzzqk+FD+99n0uoiGFDHMRjpQ1B4yFHzfeAYA3++ty5dBXAAAAAElFTkSuQmCC" SearchSteps="Selector, FuzzySelector, Image"/>
+                                      </scg:List>
+                                    </uix:TargetAnchorable.Anchors>
+                                  </uix:TargetAnchorable>
+                                </uix:NTypeInto.Target>
+                                <uix:NTypeInto.Text>
+                                  <InArgument x:TypeArguments="x:String">
+                                    <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_137">varURL +"[k(enter)]"</CSharpValue>
+                                  </InArgument>
+                                </uix:NTypeInto.Text>
+                              </uix:NTypeInto>
+                              <ui:GetActiveWindow DisplayName="Identificar la ventana abierta de Chrome"><ui:GetActiveWindow.ApplicationWindow><OutArgument x:TypeArguments="ui:Window"><CSharpReference x:TypeArguments="ui:Window">chromeWindow</CSharpReference></OutArgument></ui:GetActiveWindow.ApplicationWindow></ui:GetActiveWindow><ui:MaximizeWindow DisplayName="Maximizar Chrome para ejecutar la prueba"><ui:MaximizeWindow.Window><InArgument x:TypeArguments="ui:Window"><CSharpValue x:TypeArguments="ui:Window">chromeWindow</CSharpValue></InArgument></ui:MaximizeWindow.Window></ui:MaximizeWindow><ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="758,3036" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_2">
+                                <ueab:ExcelProcessScopeX.Body>
+                                  <ActivityAction x:TypeArguments="ui:IExcelProcess">
+                                    <ActivityAction.Argument>
+                                      <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag"/>
+                                    </ActivityAction.Argument>
+                                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="724,2920" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="690,2856" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_2" ResizeWindow="None">
+                                        <ueab:ExcelApplicationCard.Body>
+                                          <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                                            <ActivityAction.Argument>
+                                              <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel"/>
+                                            </ActivityAction.Argument>
+                                            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="656,2556" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                              <ueab:ExcelForEachRowX DisplayName="Leer pasos de CARACTERISTICAS en orden" EmptyRowBehavior="Stop" HasHeaders="True" sap:VirtualizedContainerService.HintSize="622,2492" sap2010:WorkflowViewState.IdRef="ExcelForEachRowX_2" SaveAfterEachRow="False">
+                                                <ueab:ExcelForEachRowX.Body>
+                                                  <ActivityAction x:TypeArguments="ue:CurrentRowQuickHandle, x:Int32">
+                                                    <ActivityAction.Argument1>
+                                                      <DelegateInArgument x:TypeArguments="ue:CurrentRowQuickHandle" Name="charvar"/>
+                                                    </ActivityAction.Argument1>
+                                                    <ActivityAction.Argument2>
+                                                      <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex"/>
+                                                    </ActivityAction.Argument2>
+                                                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="588,2280" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                                                      <Sequence.Variables>
+                                                        <Variable x:TypeArguments="x:String" Default="input" Name="type"/>
+                                                        <Variable x:TypeArguments="x:String" Default="none" Name="tag"/>
+                                                        <Variable x:TypeArguments="x:String" Name="tagValue"/>
+                                                        <Variable x:TypeArguments="x:String" Name="valueId"/>
+                                                        <Variable x:TypeArguments="x:String" Name="valCssSelector"/>
+                                                        <Variable x:TypeArguments="x:String" Name="attribute"/>
+                                                        <Variable x:TypeArguments="x:String" Name="attributeValue"/>
+                                                        <Variable x:TypeArguments="x:String" Name="action"/>
+                                                        <Variable x:TypeArguments="x:String" Name="screenshot"/>
+                                                        <Variable x:TypeArguments="x:String" Name="statement"/>
+                                                        <Variable x:TypeArguments="x:String" Name="pFuncional"/>
+                                                        <Variable x:TypeArguments="x:String" Name="HUs"/>
+                                                        <Variable x:TypeArguments="x:String" Name="HU"/>
+                                                        <Variable x:TypeArguments="x:String" Name="critAceptacion"/>
+                                                      </Sequence.Variables>
+                                                      <sap:WorkflowViewStateService.ViewState>
+                                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                        </scg:Dictionary>
+                                                      </sap:WorkflowViewStateService.ViewState>
+                                                      <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="554,416" sap2010:WorkflowViewState.IdRef="MultipleAssign_1">
+                                                        <ui:MultipleAssign.AssignOperations>
+                                                          <scg:List x:TypeArguments="ui:AssignOperation" Capacity="16">
+                                                            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_1">
+                                                              <ui:AssignOperation.To>
+                                                                <OutArgument x:TypeArguments="x:String">
+                                                                  <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_9">tag</CSharpReference>
+                                                                </OutArgument>
+                                                              </ui:AssignOperation.To>
+                                                              <ui:AssignOperation.Value>
+                                                                <InArgument x:TypeArguments="x:String">
+                                                                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_105">charvar.ByField["TAG"]</CSharpValue>
+                                                                </InArgument>
+                                                              </ui:AssignOperation.Value>
+                                                            </ui:AssignOperation>
+                                                            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_2">
+                                                              <ui:AssignOperation.To>
+                                                                <OutArgument x:TypeArguments="x:String">
+                                                                  <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_10">attribute</CSharpReference>
+                                                                </OutArgument>
+                                                              </ui:AssignOperation.To>
+                                                              <ui:AssignOperation.Value>
+                                                                <InArgument x:TypeArguments="x:String">
+                                                                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_42">charvar.ByField["ATRIBUTE"]</CSharpValue>
+                                                                </InArgument>
+                                                              </ui:AssignOperation.Value>
+                                                            </ui:AssignOperation>
+                                                            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_3">
+                                                              <ui:AssignOperation.To>
+                                                                <OutArgument x:TypeArguments="x:String">
+                                                                  <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_11">attributeValue</CSharpReference>
+                                                                </OutArgument>
+                                                              </ui:AssignOperation.To>
+                                                              <ui:AssignOperation.Value>
+                                                                <InArgument x:TypeArguments="x:String">
+                                                                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_43">charvar.ByField["ATRIBUTE-VALUE"]</CSharpValue>
+                                                                </InArgument>
+                                                              </ui:AssignOperation.Value>
+                                                            </ui:AssignOperation>
+                                                            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_5">
+                                                              <ui:AssignOperation.To>
+                                                                <OutArgument x:TypeArguments="x:String">
+                                                                  <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_12">action</CSharpReference>
+                                                                </OutArgument>
+                                                              </ui:AssignOperation.To>
+                                                              <ui:AssignOperation.Value>
+                                                                <InArgument x:TypeArguments="x:String">
+                                                                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_44">charvar.ByField["ACCION"]</CSharpValue>
+                                                                </InArgument>
+                                                              </ui:AssignOperation.Value>
+                                                            </ui:AssignOperation>
+                                                            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_4">
+                                                              <ui:AssignOperation.To>
+                                                                <OutArgument x:TypeArguments="x:String">
+                                                                  <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_8">valueId</CSharpReference>
+                                                                </OutArgument>
+                                                              </ui:AssignOperation.To>
+                                                              <ui:AssignOperation.Value>
+                                                                <InArgument x:TypeArguments="x:String">
+                                                                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_35">charvar.ByField["ID_DATOS"]</CSharpValue>
+                                                                </InArgument>
+                                                              </ui:AssignOperation.Value>
+                                                            </ui:AssignOperation>
+                                                            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_6">
+                                                              <ui:AssignOperation.To>
+                                                                <OutArgument x:TypeArguments="x:String">
+                                                                  <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_13">valCssSelector</CSharpReference>
+                                                                </OutArgument>
+                                                              </ui:AssignOperation.To>
+                                                              <ui:AssignOperation.Value>
+                                                                <InArgument x:TypeArguments="x:String">
+                                                                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_45">tag + "[" + attribute+"="+"&amp;quot;"+attributeValue+"&amp;quot;]"</CSharpValue>
+                                                                </InArgument>
+                                                              </ui:AssignOperation.Value>
+                                                            </ui:AssignOperation>
+                                                            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_7">
+                                                              <ui:AssignOperation.To>
+                                                                <OutArgument x:TypeArguments="x:String">
+                                                                  <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_21">screenshot</CSharpReference>
+                                                                </OutArgument>
+                                                              </ui:AssignOperation.To>
+                                                              <ui:AssignOperation.Value>
+                                                                <InArgument x:TypeArguments="x:String">
+                                                                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_73">charvar.ByField["SCREENSHOT"]</CSharpValue>
+                                                                </InArgument>
+                                                              </ui:AssignOperation.Value>
+                                                            </ui:AssignOperation>
+                                                            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_8">
+                                                              <ui:AssignOperation.To>
+                                                                <OutArgument x:TypeArguments="x:String">
+                                                                  <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_29">pFuncional</CSharpReference>
+                                                                </OutArgument>
+                                                              </ui:AssignOperation.To>
+                                                              <ui:AssignOperation.Value>
+                                                                <InArgument x:TypeArguments="x:String">
+                                                                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_131">charvar.ByField["Prueba funcional "]</CSharpValue>
+                                                                </InArgument>
+                                                              </ui:AssignOperation.Value>
+                                                            </ui:AssignOperation>
+                                                            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_9">
+                                                              <ui:AssignOperation.To>
+                                                                <OutArgument x:TypeArguments="x:String">
+                                                                  <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_30">HU</CSharpReference>
+                                                                </OutArgument>
+                                                              </ui:AssignOperation.To>
+                                                              <ui:AssignOperation.Value>
+                                                                <InArgument x:TypeArguments="x:String">
+                                                                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_132">charvar.ByField["Historia de Usuario"]</CSharpValue>
+                                                                </InArgument>
+                                                              </ui:AssignOperation.Value>
+                                                            </ui:AssignOperation>
+                                                            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_10">
+                                                              <ui:AssignOperation.To>
+                                                                <OutArgument x:TypeArguments="x:String">
+                                                                  <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_31">critAceptacion</CSharpReference>
+                                                                </OutArgument>
+                                                              </ui:AssignOperation.To>
+                                                              <ui:AssignOperation.Value>
+                                                                <InArgument x:TypeArguments="x:String">
+                                                                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_133">charvar.ByField["Criterio de aceptacion "]</CSharpValue>
+                                                                </InArgument>
+                                                              </ui:AssignOperation.Value>
+                                                            </ui:AssignOperation>
+                                                          </scg:List>
+                                                        </ui:MultipleAssign.AssignOperations>
+                                                      </ui:MultipleAssign><ui:LogMessage DisplayName="Registro del robot" Level="Info"><ui:LogMessage.Message><InArgument x:TypeArguments="x:Object"><CSharpValue x:TypeArguments="x:Object">"RPA_EXCEL STEP_STARTED id=" + charvar.ByField["ID"].ToString() + " criterio=" + HU + " accion=" + action</CSharpValue></InArgument></ui:LogMessage.Message></ui:LogMessage>
+                                                      <If sap:VirtualizedContainerService.HintSize="554,419" sap2010:WorkflowViewState.IdRef="If_11">
+                                                        <If.Condition>
+                                                          <InArgument x:TypeArguments="x:Boolean">
+                                                            <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_135">tag == null || attribute == null || attributeValue == null || action == null || valueId == null || valCssSelector == null || screenshot == null || HU == null || critAceptacion == null</CSharpValue>
+                                                          </InArgument>
+                                                        </If.Condition>
+                                                        <If.Then>
+                                                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,182" sap2010:WorkflowViewState.IdRef="Sequence_41">
+                                                            <sap:WorkflowViewStateService.ViewState>
+                                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                              </scg:Dictionary>
+                                                            </sap:WorkflowViewStateService.ViewState>
+                                                            <Throw sap:VirtualizedContainerService.HintSize="416,118" sap2010:WorkflowViewState.IdRef="Throw_3">
+                                                              <InArgument x:TypeArguments="s:Exception">
+                                                                <CSharpValue x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="CSharpValue`1_97">new BusinessRuleException("Algunos de los valores dentro de la tabla son nulos, por favor revisar.")</CSharpValue>
+                                                              </InArgument>
+                                                            </Throw>
+                                                          </Sequence>
+                                                        </If.Then>
+                                                        <If.Else>
+                                                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,94" sap2010:WorkflowViewState.IdRef="Sequence_42">
+                                                            <sap:WorkflowViewStateService.ViewState>
+                                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                              </scg:Dictionary>
+                                                            </sap:WorkflowViewStateService.ViewState>
+                                                          </Sequence>
+                                                        </If.Else>
+                                                      </If>
+                                                      <If sap:VirtualizedContainerService.HintSize="554,353" sap2010:WorkflowViewState.IdRef="If_1">
+                                                        <If.Condition>
+                                                          <InArgument x:TypeArguments="x:Boolean">
+                                                            <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_46">action == "input"</CSharpValue>
+                                                          </InArgument>
+                                                        </If.Condition>
+                                                        <If.Then>
+                                                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,116" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                                                            <sap:WorkflowViewStateService.ViewState>
+                                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                              </scg:Dictionary>
+                                                            </sap:WorkflowViewStateService.ViewState>
+                                                            <If sap:VirtualizedContainerService.HintSize="416,52" sap2010:WorkflowViewState.IdRef="If_2">
+                                                              <If.Condition>
+                                                                <InArgument x:TypeArguments="x:Boolean">
+                                                                  <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_49">tag == "input"</CSharpValue>
+                                                                </InArgument>
+                                                              </If.Condition>
+                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                                </scg:Dictionary>
+                                                              </sap:WorkflowViewStateService.ViewState>
+                                                              <If.Then>
+                                                                <Sequence sap:VirtualizedContainerService.HintSize="376,206" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                                                                  <sap:WorkflowViewStateService.ViewState>
+                                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                    </scg:Dictionary>
+                                                                  </sap:WorkflowViewStateService.ViewState>
+                                                                  <ui:TypeInto AlterIfDisabled="{x:Null}" ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="True" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" DisplayName="Type Into" sap:VirtualizedContainerService.HintSize="334,114" sap2010:WorkflowViewState.IdRef="TypeInto_1">
+                                                                    <ui:TypeInto.Target>
+                                                                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="381f5752-ed6c-4d53-b94d-3d25645b822a">
+                                                                        <ui:Target.Selector>
+                                                                          <InArgument x:TypeArguments="x:String">
+                                                                            <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_47">String.Format("&lt;webctrl css-selector='{0}' /&gt;", System.Security.SecurityElement.Escape(System.Net.WebUtility.HtmlDecode(valCssSelector)))</CSharpValue>
+                                                                          </InArgument>
+                                                                        </ui:Target.Selector>
+                                                                        <ui:Target.TimeoutMS>
+                                                                          <InArgument x:TypeArguments="x:Int32"/>
+                                                                        </ui:Target.TimeoutMS>
+                                                                        <ui:Target.WaitForReady>
+                                                                          <InArgument x:TypeArguments="ui:WaitForReady"/>
+                                                                        </ui:Target.WaitForReady>
+                                                                      </ui:Target>
+                                                                    </ui:TypeInto.Target>
+                                                                    <ui:TypeInto.Text>
+                                                                      <InArgument x:TypeArguments="x:String">
+                                                                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_36">DictionaryData[valueId]</CSharpValue>
+                                                                      </InArgument>
+                                                                    </ui:TypeInto.Text>
+                                                                  </ui:TypeInto>
+                                                                </Sequence>
+                                                              </If.Then>
+                                                              <If.Else>
+                                                                <Sequence sap:VirtualizedContainerService.HintSize="989,1039" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                                                                  <sap:WorkflowViewStateService.ViewState>
+                                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                    </scg:Dictionary>
+                                                                  </sap:WorkflowViewStateService.ViewState>
+                                                                  <If sap:VirtualizedContainerService.HintSize="947,947" sap2010:WorkflowViewState.IdRef="If_3">
+                                                                    <If.Condition>
+                                                                      <InArgument x:TypeArguments="x:Boolean">
+                                                                        <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_51">tag == "selector"</CSharpValue>
+                                                                      </InArgument>
+                                                                    </If.Condition>
+                                                                    <If.Then>
+                                                                      <Sequence sap:VirtualizedContainerService.HintSize="376,306" sap2010:WorkflowViewState.IdRef="Sequence_17">
+                                                                        <Sequence.Variables>
+                                                                          <Variable x:TypeArguments="x:String" Name="valSelector"/>
+                                                                        </Sequence.Variables>
+                                                                        <sap:WorkflowViewStateService.ViewState>
+                                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                          </scg:Dictionary>
+                                                                        </sap:WorkflowViewStateService.ViewState>
+                                                                        <Assign sap:VirtualizedContainerService.HintSize="334,60" sap2010:WorkflowViewState.IdRef="Assign_2">
+                                                                          <Assign.To>
+                                                                            <OutArgument x:TypeArguments="x:String">
+                                                                              <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_14">valSelector</CSharpReference>
+                                                                            </OutArgument>
+                                                                          </Assign.To>
+                                                                          <Assign.Value>
+                                                                            <InArgument x:TypeArguments="x:String">
+                                                                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_52">attribute.Replace(" &gt; ", "&amp;gt;" );</CSharpValue>
+                                                                            </InArgument>
+                                                                          </Assign.Value>
+                                                                        </Assign>
+                                                                        <ui:TypeInto AlterIfDisabled="{x:Null}" ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="True" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" DisplayName="Type Into" sap:VirtualizedContainerService.HintSize="334,114" sap2010:WorkflowViewState.IdRef="TypeInto_2">
+                                                                          <ui:TypeInto.Target>
+                                                                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="8d5705d5-1863-424f-a35e-bea11aee707b">
+                                                                              <ui:Target.Selector>
+                                                                                <InArgument x:TypeArguments="x:String">
+                                                                                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_54">String.Format("&lt;webctrl css-selector='{0}' /&gt;", System.Security.SecurityElement.Escape(System.Net.WebUtility.HtmlDecode(valSelector)))</CSharpValue>
+                                                                                </InArgument>
+                                                                              </ui:Target.Selector>
+                                                                              <ui:Target.TimeoutMS>
+                                                                                <InArgument x:TypeArguments="x:Int32"/>
+                                                                              </ui:Target.TimeoutMS>
+                                                                              <ui:Target.WaitForReady>
+                                                                                <InArgument x:TypeArguments="ui:WaitForReady"/>
+                                                                              </ui:Target.WaitForReady>
+                                                                            </ui:Target>
+                                                                          </ui:TypeInto.Target>
+                                                                          <ui:TypeInto.Text>
+                                                                            <InArgument x:TypeArguments="x:String">
+                                                                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_53">DictionaryData[valueId]</CSharpValue>
+                                                                            </InArgument>
+                                                                          </ui:TypeInto.Text>
+                                                                        </ui:TypeInto>
+                                                                      </Sequence>
+                                                                    </If.Then>
+                                                                    <If.Else>
+                                                                      <Sequence sap:VirtualizedContainerService.HintSize="526,789" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                                                                        <Sequence.Variables>
+                                                                          <Variable x:TypeArguments="x:String" Name="valSelector"/>
+                                                                        </Sequence.Variables>
+                                                                        <sap:WorkflowViewStateService.ViewState>
+                                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                          </scg:Dictionary>
+                                                                        </sap:WorkflowViewStateService.ViewState>
+                                                                        <If sap:VirtualizedContainerService.HintSize="484,697" sap2010:WorkflowViewState.IdRef="If_4">
+                                                                          <If.Condition>
+                                                                            <InArgument x:TypeArguments="x:Boolean">
+                                                                              <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_58">tag == "xpath"</CSharpValue>
+                                                                            </InArgument>
+                                                                          </If.Condition>
+                                                                          <If.Then>
+                                                                            <Sequence sap:VirtualizedContainerService.HintSize="376,510" sap2010:WorkflowViewState.IdRef="Sequence_20">
+                                                                              <Sequence.Variables>
+                                                                                <Variable x:TypeArguments="x:String" Name="valXpath"/>
+                                                                                <Variable x:TypeArguments="x:String" Name="xpathValidate"/>
+                                                                              </Sequence.Variables>
+                                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                </scg:Dictionary>
+                                                                              </sap:WorkflowViewStateService.ViewState>
+                                                                              <Assign sap:VirtualizedContainerService.HintSize="334,60" sap2010:WorkflowViewState.IdRef="Assign_3">
+                                                                                <Assign.To>
+                                                                                  <OutArgument x:TypeArguments="x:String">
+                                                                                    <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_16">valXpath</CSharpReference>
+                                                                                  </OutArgument>
+                                                                                </Assign.To>
+                                                                                <Assign.Value>
+                                                                                  <InArgument x:TypeArguments="x:String">
+                                                                                    <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_59">attribute.Replace(" &gt; ", "&amp;gt;" );</CSharpValue>
+                                                                                  </InArgument>
+                                                                                </Assign.Value>
+                                                                              </Assign>
+                                                                              <ui:InvokeCode ContinueOnError="{x:Null}" Code="string source = xpath.Trim();&#10;var byAttribute = System.Text.RegularExpressions.Regex.Match(source, @&quot;^//(?&lt;tag&gt;[A-Za-z][\w-]*|\*)\[@(?&lt;key&gt;[\w-]+)=(?&lt;quote&gt;[&quot;&quot;'])(?&lt;value&gt;.*?)\k&lt;quote&gt;\]$&quot;);&#10;if (byAttribute.Success)&#10;{&#10;    string name = byAttribute.Groups[&quot;tag&quot;].Value;&#10;    string key = byAttribute.Groups[&quot;key&quot;].Value;&#10;    string value = byAttribute.Groups[&quot;value&quot;].Value.Replace(&quot;\\&quot;, &quot;\\\\&quot;).Replace(&quot;\&quot;&quot;, &quot;\\\&quot;&quot;);&#10;    xpathValidate = (name == &quot;*&quot; ? &quot;&quot; : name) + &quot;[&quot; + key + &quot;=\&quot;&quot; + value + &quot;\&quot;]&quot;;&#10;}&#10;else if (System.Text.RegularExpressions.Regex.IsMatch(source, @&quot;^(/[A-Za-z][\w-]*(\[\d+\])?)+$&quot;))&#10;{&#10;    var items = source.Substring(1).Split('/');&#10;    for (int i = 0; i &lt; items.Length; i++)&#10;    {&#10;        items[i] = System.Text.RegularExpressions.Regex.Replace(items[i], @&quot;\[(\d+)\]&quot;, &quot;:nth-of-type($1)&quot;);&#10;    }&#10;    xpathValidate = string.Join(&quot; &gt; &quot;, items);&#10;}&#10;else&#10;{&#10;    throw new System.IO.InvalidDataException(&quot;XPath no compatible. Use un XPath absoluto de Chrome o copie el selector CSS: &quot; + source);&#10;}" DisplayName="Convertir el XPath de Excel a un localizador del navegador" sap:VirtualizedContainerService.HintSize="334,164" sap2010:WorkflowViewState.IdRef="InvokeCode_1" Language="CSharp">
+                                                                                <ui:InvokeCode.Arguments>
+                                                                                  <InArgument x:TypeArguments="x:String" x:Key="xpath">
+                                                                                    <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_60">valXpath</CSharpValue>
+                                                                                  </InArgument>
+                                                                                  <OutArgument x:TypeArguments="x:String" x:Key="xpathValidate">
+                                                                                    <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_17">xpathValidate</CSharpReference>
+                                                                                  </OutArgument>
+                                                                                </ui:InvokeCode.Arguments>
+                                                                              </ui:InvokeCode>
+                                                                              <ui:TypeInto AlterIfDisabled="{x:Null}" ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="True" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" DisplayName="Type Into" sap:VirtualizedContainerService.HintSize="334,114" sap2010:WorkflowViewState.IdRef="TypeInto_3">
+                                                                                <ui:TypeInto.Target>
+                                                                                  <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="8d5705d5-1863-424f-a35e-bea11aee707b">
+                                                                                    <ui:Target.Selector>
+                                                                                      <InArgument x:TypeArguments="x:String">
+                                                                                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_61">String.Format("&lt;webctrl css-selector='{0}' /&gt;", System.Security.SecurityElement.Escape(System.Net.WebUtility.HtmlDecode(xpathValidate)))</CSharpValue>
+                                                                                      </InArgument>
+                                                                                    </ui:Target.Selector>
+                                                                                    <ui:Target.TimeoutMS>
+                                                                                      <InArgument x:TypeArguments="x:Int32"/>
+                                                                                    </ui:Target.TimeoutMS>
+                                                                                    <ui:Target.WaitForReady>
+                                                                                      <InArgument x:TypeArguments="ui:WaitForReady"/>
+                                                                                    </ui:Target.WaitForReady>
+                                                                                  </ui:Target>
+                                                                                </ui:TypeInto.Target>
+                                                                                <ui:TypeInto.Text>
+                                                                                  <InArgument x:TypeArguments="x:String">
+                                                                                    <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_56">DictionaryData[valueId]</CSharpValue>
+                                                                                  </InArgument>
+                                                                                </ui:TypeInto.Text>
+                                                                              </ui:TypeInto>
+                                                                            </Sequence>
+                                                                          </If.Then>
+                                                                          <If.Else>
+                                                                            <Sequence sap2010:WorkflowViewState.IdRef="Sequence_21">
+                                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                </scg:Dictionary>
+                                                                              </sap:WorkflowViewStateService.ViewState>
+                                                                            </Sequence>
+                                                                          </If.Else>
+                                                                        </If>
+                                                                      </Sequence>
+                                                                    </If.Else>
+                                                                  </If>
+                                                                </Sequence>
+                                                              </If.Else>
+                                                            </If>
+                                                          </Sequence>
+                                                        </If.Then>
+                                                        <If.Else>
+                                                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,94" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                                                            <sap:WorkflowViewStateService.ViewState>
+                                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                              </scg:Dictionary>
+                                                            </sap:WorkflowViewStateService.ViewState>
+                                                          </Sequence>
+                                                        </If.Else>
+                                                      </If>
+                                                      <ui:IfElseIf DisplayName="Else If" sap:VirtualizedContainerService.HintSize="1040,4442" sap2010:WorkflowViewState.IdRef="IfElseIf_1">
+                                                        <ui:IfElseIf.ConditionBlocks>
+                                                          <sc:BindingList x:TypeArguments="ui:IfElseIfBlock" AllowEdit="True" AllowNew="True" AllowRemove="True" RaiseListChangedEvents="True">
+                                                            <ui:IfElseIfBlock BlockType="If">
+                                                              <ui:IfElseIfBlock.Condition>
+                                                                <InArgument x:TypeArguments="x:Boolean">
+                                                                  <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_48">action == "click"</CSharpValue>
+                                                                </InArgument>
+                                                              </ui:IfElseIfBlock.Condition>
+                                                              <ui:IfElseIfBlock.Then>
+                                                                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="989,1139" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                                                                  <sap:WorkflowViewStateService.ViewState>
+                                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                    </scg:Dictionary>
+                                                                  </sap:WorkflowViewStateService.ViewState>
+                                                                  <If sap:VirtualizedContainerService.HintSize="488,1079" sap2010:WorkflowViewState.IdRef="If_6">
+                                                                    <If.Condition>
+                                                                      <InArgument x:TypeArguments="x:Boolean">
+                                                                        <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_62">tag == "selector"</CSharpValue>
+                                                                      </InArgument>
+                                                                    </If.Condition>
+                                                                    <If.Then>
+                                                                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="486,357" sap2010:WorkflowViewState.IdRef="Sequence_22">
+                                                                        <Sequence.Variables>
+                                                                          <Variable x:TypeArguments="x:String" Name="valSelector"/>
+                                                                        </Sequence.Variables>
+                                                                        <sap:WorkflowViewStateService.ViewState>
+                                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                          </scg:Dictionary>
+                                                                        </sap:WorkflowViewStateService.ViewState>
+                                                                        <Assign sap:VirtualizedContainerService.HintSize="452,179" sap2010:WorkflowViewState.IdRef="Assign_4">
+                                                                          <Assign.To>
+                                                                            <OutArgument x:TypeArguments="x:String">
+                                                                              <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_18">valSelector</CSharpReference>
+                                                                            </OutArgument>
+                                                                          </Assign.To>
+                                                                          <Assign.Value>
+                                                                            <InArgument x:TypeArguments="x:String">
+                                                                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_63">attribute.Replace(" &gt; ", "&amp;gt;" );</CSharpValue>
+                                                                            </InArgument>
+                                                                          </Assign.Value>
+                                                                        </Assign>
+                                                                        <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" sap:VirtualizedContainerService.HintSize="452,114" sap2010:WorkflowViewState.IdRef="Click_2" KeyModifiers="None" MouseButton="BTN_LEFT">
+                                                                          <ui:Click.CursorPosition>
+                                                                            <ui:CursorPosition Position="Center">
+                                                                              <ui:CursorPosition.OffsetX>
+                                                                                <InArgument x:TypeArguments="x:Int32"/>
+                                                                              </ui:CursorPosition.OffsetX>
+                                                                              <ui:CursorPosition.OffsetY>
+                                                                                <InArgument x:TypeArguments="x:Int32"/>
+                                                                              </ui:CursorPosition.OffsetY>
+                                                                            </ui:CursorPosition>
+                                                                          </ui:Click.CursorPosition>
+                                                                          <ui:Click.Target>
+                                                                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a9f98b0e-fe88-4a3a-a3a0-02e578a73829">
+                                                                              <ui:Target.Selector>
+                                                                                <InArgument x:TypeArguments="x:String">
+                                                                                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_71">String.Format("&lt;webctrl css-selector='{0}' /&gt;", System.Security.SecurityElement.Escape(System.Net.WebUtility.HtmlDecode(valSelector)))</CSharpValue>
+                                                                                </InArgument>
+                                                                              </ui:Target.Selector>
+                                                                              <ui:Target.TimeoutMS>
+                                                                                <InArgument x:TypeArguments="x:Int32"/>
+                                                                              </ui:Target.TimeoutMS>
+                                                                              <ui:Target.WaitForReady>
+                                                                                <InArgument x:TypeArguments="ui:WaitForReady"/>
+                                                                              </ui:Target.WaitForReady>
+                                                                            </ui:Target>
+                                                                          </ui:Click.Target>
+                                                                        </ui:Click>
+                                                                      </Sequence>
+                                                                    </If.Then>
+                                                                    <If.Else>
+                                                                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="486,592" sap2010:WorkflowViewState.IdRef="Sequence_25">
+                                                                        <Sequence.Variables>
+                                                                          <Variable x:TypeArguments="x:String" Name="valSelector"/>
+                                                                        </Sequence.Variables>
+                                                                        <sap:WorkflowViewStateService.ViewState>
+                                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                          </scg:Dictionary>
+                                                                        </sap:WorkflowViewStateService.ViewState>
+                                                                        <If sap:VirtualizedContainerService.HintSize="452,528" sap2010:WorkflowViewState.IdRef="If_5">
+                                                                          <If.Condition>
+                                                                            <InArgument x:TypeArguments="x:Boolean">
+                                                                              <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_66">tag == "xpath"</CSharpValue>
+                                                                            </InArgument>
+                                                                          </If.Condition>
+                                                                          <If.Then>
+                                                                            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,374" sap2010:WorkflowViewState.IdRef="Sequence_23">
+                                                                              <Sequence.Variables>
+                                                                                <Variable x:TypeArguments="x:String" Name="valXpath"/>
+                                                                                <Variable x:TypeArguments="x:String" Name="xpathValidate"/>
+                                                                              </Sequence.Variables>
+                                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                </scg:Dictionary>
+                                                                              </sap:WorkflowViewStateService.ViewState>
+                                                                              <Assign sap:VirtualizedContainerService.HintSize="334,60" sap2010:WorkflowViewState.IdRef="Assign_5">
+                                                                                <Assign.To>
+                                                                                  <OutArgument x:TypeArguments="x:String">
+                                                                                    <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_19">valXpath</CSharpReference>
+                                                                                  </OutArgument>
+                                                                                </Assign.To>
+                                                                                <Assign.Value>
+                                                                                  <InArgument x:TypeArguments="x:String">
+                                                                                    <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_67">attribute.Replace(" &gt; ", "&amp;gt;" );</CSharpValue>
+                                                                                  </InArgument>
+                                                                                </Assign.Value>
+                                                                              </Assign>
+                                                                              <ui:InvokeCode ContinueOnError="{x:Null}" Code="string source = xpath.Trim();&#10;var byAttribute = System.Text.RegularExpressions.Regex.Match(source, @&quot;^//(?&lt;tag&gt;[A-Za-z][\w-]*|\*)\[@(?&lt;key&gt;[\w-]+)=(?&lt;quote&gt;[&quot;&quot;'])(?&lt;value&gt;.*?)\k&lt;quote&gt;\]$&quot;);&#10;if (byAttribute.Success)&#10;{&#10;    string name = byAttribute.Groups[&quot;tag&quot;].Value;&#10;    string key = byAttribute.Groups[&quot;key&quot;].Value;&#10;    string value = byAttribute.Groups[&quot;value&quot;].Value.Replace(&quot;\\&quot;, &quot;\\\\&quot;).Replace(&quot;\&quot;&quot;, &quot;\\\&quot;&quot;);&#10;    xpathValidate = (name == &quot;*&quot; ? &quot;&quot; : name) + &quot;[&quot; + key + &quot;=\&quot;&quot; + value + &quot;\&quot;]&quot;;&#10;}&#10;else if (System.Text.RegularExpressions.Regex.IsMatch(source, @&quot;^(/[A-Za-z][\w-]*(\[\d+\])?)+$&quot;))&#10;{&#10;    var items = source.Substring(1).Split('/');&#10;    for (int i = 0; i &lt; items.Length; i++)&#10;    {&#10;        items[i] = System.Text.RegularExpressions.Regex.Replace(items[i], @&quot;\[(\d+)\]&quot;, &quot;:nth-of-type($1)&quot;);&#10;    }&#10;    xpathValidate = string.Join(&quot; &gt; &quot;, items);&#10;}&#10;else&#10;{&#10;    throw new System.IO.InvalidDataException(&quot;XPath no compatible. Use un XPath absoluto de Chrome o copie el selector CSS: &quot; + source);&#10;}" DisplayName="Convertir el XPath de Excel a un localizador del navegador" sap:VirtualizedContainerService.HintSize="334,164" sap2010:WorkflowViewState.IdRef="InvokeCode_2" Language="CSharp">
+                                                                                <ui:InvokeCode.Arguments>
+                                                                                  <InArgument x:TypeArguments="x:String" x:Key="xpath">
+                                                                                    <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_68">valXpath</CSharpValue>
+                                                                                  </InArgument>
+                                                                                  <OutArgument x:TypeArguments="x:String" x:Key="xpathValidate">
+                                                                                    <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_20">xpathValidate</CSharpReference>
+                                                                                  </OutArgument>
+                                                                                </ui:InvokeCode.Arguments>
+                                                                              </ui:InvokeCode>
+                                                                              <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" sap:VirtualizedContainerService.HintSize="334,86" sap2010:WorkflowViewState.IdRef="Click_3" KeyModifiers="None" MouseButton="BTN_LEFT">
+                                                                                <ui:Click.CursorPosition>
+                                                                                  <ui:CursorPosition Position="Center">
+                                                                                    <ui:CursorPosition.OffsetX>
+                                                                                      <InArgument x:TypeArguments="x:Int32"/>
+                                                                                    </ui:CursorPosition.OffsetX>
+                                                                                    <ui:CursorPosition.OffsetY>
+                                                                                      <InArgument x:TypeArguments="x:Int32"/>
+                                                                                    </ui:CursorPosition.OffsetY>
+                                                                                  </ui:CursorPosition>
+                                                                                </ui:Click.CursorPosition>
+                                                                                <ui:Click.Target>
+                                                                                  <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a9f98b0e-fe88-4a3a-a3a0-02e578a73829">
+                                                                                    <ui:Target.Selector>
+                                                                                      <InArgument x:TypeArguments="x:String">
+                                                                                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_72">String.Format("&lt;webctrl css-selector='{0}' /&gt;", System.Security.SecurityElement.Escape(System.Net.WebUtility.HtmlDecode(xpathValidate)))</CSharpValue>
+                                                                                      </InArgument>
+                                                                                    </ui:Target.Selector>
+                                                                                    <ui:Target.TimeoutMS>
+                                                                                      <InArgument x:TypeArguments="x:Int32"/>
+                                                                                    </ui:Target.TimeoutMS>
+                                                                                    <ui:Target.WaitForReady>
+                                                                                      <InArgument x:TypeArguments="ui:WaitForReady"/>
+                                                                                    </ui:Target.WaitForReady>
+                                                                                  </ui:Target>
+                                                                                </ui:Click.Target>
+                                                                              </ui:Click>
+                                                                            </Sequence>
+                                                                          </If.Then>
+                                                                          <If.Else>
+                                                                            <Sequence DisplayName="Else" sap2010:WorkflowViewState.IdRef="Sequence_24">
+                                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                </scg:Dictionary>
+                                                                              </sap:WorkflowViewStateService.ViewState>
+                                                                            </Sequence>
+                                                                          </If.Else>
+                                                                        </If>
+                                                                      </Sequence>
+                                                                    </If.Else>
+                                                                  </If>
+                                                                </Sequence>
+                                                              </ui:IfElseIfBlock.Then>
+                                                            </ui:IfElseIfBlock>
+                                                            <ui:IfElseIfBlock BlockType="ElseIf">
+                                                              <ui:IfElseIfBlock.Condition>
+                                                                <InArgument x:TypeArguments="x:Boolean">
+                                                                  <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_106">action == "delay"</CSharpValue>
+                                                                </InArgument>
+                                                              </ui:IfElseIfBlock.Condition>
+                                                              <ui:IfElseIfBlock.Then>
+                                                                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="989,174" sap2010:WorkflowViewState.IdRef="Sequence_46">
+                                                                  <sap:WorkflowViewStateService.ViewState>
+                                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                    </scg:Dictionary>
+                                                                  </sap:WorkflowViewStateService.ViewState>
+                                                                  <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="Delay_1"/>
+                                                                </Sequence>
+                                                              </ui:IfElseIfBlock.Then>
+                                                            </ui:IfElseIfBlock>
+                                                            <ui:IfElseIfBlock BlockType="ElseIf">
+                                                              <ui:IfElseIfBlock.Condition>
+                                                                <InArgument x:TypeArguments="x:Boolean">
+                                                                  <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_107">action == "select"</CSharpValue>
+                                                                </InArgument>
+                                                              </ui:IfElseIfBlock.Condition>
+                                                              <ui:IfElseIfBlock.Then>
+                                                                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="989,1348" sap2010:WorkflowViewState.IdRef="Sequence_47">
+                                                                  <sap:WorkflowViewStateService.ViewState>
+                                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                    </scg:Dictionary>
+                                                                  </sap:WorkflowViewStateService.ViewState>
+                                                                  <If sap:VirtualizedContainerService.HintSize="528,1288" sap2010:WorkflowViewState.IdRef="If_13">
+                                                                    <If.Condition>
+                                                                      <InArgument x:TypeArguments="x:Boolean">
+                                                                        <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_109">tag == "selector"</CSharpValue>
+                                                                      </InArgument>
+                                                                    </If.Condition>
+                                                                    <If.Then>
+                                                                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="376,348" sap2010:WorkflowViewState.IdRef="Sequence_48">
+                                                                        <Sequence.Variables>
+                                                                          <Variable x:TypeArguments="x:String" Name="valSelector"/>
+                                                                        </Sequence.Variables>
+                                                                        <sap:WorkflowViewStateService.ViewState>
+                                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                          </scg:Dictionary>
+                                                                        </sap:WorkflowViewStateService.ViewState>
+                                                                        <Assign sap:VirtualizedContainerService.HintSize="334,60" sap2010:WorkflowViewState.IdRef="Assign_7">
+                                                                          <Assign.To>
+                                                                            <OutArgument x:TypeArguments="x:String">
+                                                                              <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_24">valSelector</CSharpReference>
+                                                                            </OutArgument>
+                                                                          </Assign.To>
+                                                                          <Assign.Value>
+                                                                            <InArgument x:TypeArguments="x:String">
+                                                                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_110">attribute.Replace(" &gt; ", "&amp;gt;" );</CSharpValue>
+                                                                            </InArgument>
+                                                                          </Assign.Value>
+                                                                        </Assign>
+                                                                        <uix:NSelectItem DisplayName="Select Item 'No Comestible'" sap:VirtualizedContainerService.HintSize="334,156" sap2010:WorkflowViewState.IdRef="NSelectItem_2" ScopeIdentifier="5de70876-f321-4f8e-a7c9-19e0c9e28ce9" Version="V1">
+                                                                          <uix:NSelectItem.Item>
+                                                                            <InArgument x:TypeArguments="x:String">
+                                                                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_111">valueId.ToString()</CSharpValue>
+                                                                            </InArgument>
+                                                                          </uix:NSelectItem.Item>
+                                                                          <uix:NSelectItem.Items>
+                                                                            <scg:List x:TypeArguments="x:String" Capacity="2">
+                                                                              <x:String>Comestible</x:String>
+                                                                              <x:String>No Comestible</x:String>
+                                                                            </scg:List>
+                                                                          </uix:NSelectItem.Items>
+                                                                          <uix:NSelectItem.Target>
+                                                                            <uix:TargetAnchorable BrowserURL="https://angularweb-app.herokuapp.com/newProduct/5" DesignTimeRectangle="361, 450, 130, 23" ElementType="DropDown" FriendlyName="'No Comestible'" FullSelectorArgument="&lt;webctrl tag='SELECT' /&gt;" Guid="5d29362a-3851-434f-9dd1-d6bb54e04579" ImageBase64="" InformativeScreenshot="958fe695539ae1035b8f69c270c9fa8f.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TdpAngular' /&gt;" SearchSteps="FuzzySelector" Visibility="Interactive">
+                                                                              <uix:TargetAnchorable.FuzzySelectorArgument>
+                                                                                <InArgument x:TypeArguments="x:String">
+                                                                                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_112">String.Format("&lt;webctrl css-selector='{0}' /&gt;", System.Security.SecurityElement.Escape(System.Net.WebUtility.HtmlDecode(valSelector)))</CSharpValue>
+                                                                                </InArgument>
+                                                                              </uix:TargetAnchorable.FuzzySelectorArgument>
+                                                                            </uix:TargetAnchorable>
+                                                                          </uix:NSelectItem.Target>
+                                                                        </uix:NSelectItem>
+                                                                      </Sequence>
+                                                                    </If.Then>
+                                                                    <If.Else>
+                                                                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="526,810" sap2010:WorkflowViewState.IdRef="Sequence_51">
+                                                                        <Sequence.Variables>
+                                                                          <Variable x:TypeArguments="x:String" Name="valSelector"/>
+                                                                        </Sequence.Variables>
+                                                                        <sap:WorkflowViewStateService.ViewState>
+                                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                          </scg:Dictionary>
+                                                                        </sap:WorkflowViewStateService.ViewState>
+                                                                        <If sap:VirtualizedContainerService.HintSize="484,718" sap2010:WorkflowViewState.IdRef="If_12">
+                                                                          <If.Condition>
+                                                                            <InArgument x:TypeArguments="x:Boolean">
+                                                                              <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_113">tag == "xpath"</CSharpValue>
+                                                                            </InArgument>
+                                                                          </If.Condition>
+                                                                          <If.Then>
+                                                                            <Sequence sap:VirtualizedContainerService.HintSize="376,552" sap2010:WorkflowViewState.IdRef="Sequence_49">
+                                                                              <Sequence.Variables>
+                                                                                <Variable x:TypeArguments="x:String" Name="valXpath"/>
+                                                                                <Variable x:TypeArguments="x:String" Name="xpathValidate"/>
+                                                                              </Sequence.Variables>
+                                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                </scg:Dictionary>
+                                                                              </sap:WorkflowViewStateService.ViewState>
+                                                                              <Assign sap:VirtualizedContainerService.HintSize="334,60" sap2010:WorkflowViewState.IdRef="Assign_8">
+                                                                                <Assign.To>
+                                                                                  <OutArgument x:TypeArguments="x:String">
+                                                                                    <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_25">valXpath</CSharpReference>
+                                                                                  </OutArgument>
+                                                                                </Assign.To>
+                                                                                <Assign.Value>
+                                                                                  <InArgument x:TypeArguments="x:String">
+                                                                                    <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_114">attribute.Replace(" &gt; ", "&amp;gt;" );</CSharpValue>
+                                                                                  </InArgument>
+                                                                                </Assign.Value>
+                                                                              </Assign>
+                                                                              <ui:InvokeCode ContinueOnError="{x:Null}" Code="string source = xpath.Trim();&#10;var byAttribute = System.Text.RegularExpressions.Regex.Match(source, @&quot;^//(?&lt;tag&gt;[A-Za-z][\w-]*|\*)\[@(?&lt;key&gt;[\w-]+)=(?&lt;quote&gt;[&quot;&quot;'])(?&lt;value&gt;.*?)\k&lt;quote&gt;\]$&quot;);&#10;if (byAttribute.Success)&#10;{&#10;    string name = byAttribute.Groups[&quot;tag&quot;].Value;&#10;    string key = byAttribute.Groups[&quot;key&quot;].Value;&#10;    string value = byAttribute.Groups[&quot;value&quot;].Value.Replace(&quot;\\&quot;, &quot;\\\\&quot;).Replace(&quot;\&quot;&quot;, &quot;\\\&quot;&quot;);&#10;    xpathValidate = (name == &quot;*&quot; ? &quot;&quot; : name) + &quot;[&quot; + key + &quot;=\&quot;&quot; + value + &quot;\&quot;]&quot;;&#10;}&#10;else if (System.Text.RegularExpressions.Regex.IsMatch(source, @&quot;^(/[A-Za-z][\w-]*(\[\d+\])?)+$&quot;))&#10;{&#10;    var items = source.Substring(1).Split('/');&#10;    for (int i = 0; i &lt; items.Length; i++)&#10;    {&#10;        items[i] = System.Text.RegularExpressions.Regex.Replace(items[i], @&quot;\[(\d+)\]&quot;, &quot;:nth-of-type($1)&quot;);&#10;    }&#10;    xpathValidate = string.Join(&quot; &gt; &quot;, items);&#10;}&#10;else&#10;{&#10;    throw new System.IO.InvalidDataException(&quot;XPath no compatible. Use un XPath absoluto de Chrome o copie el selector CSS: &quot; + source);&#10;}" DisplayName="Convertir el XPath de Excel a un localizador del navegador" sap:VirtualizedContainerService.HintSize="334,164" sap2010:WorkflowViewState.IdRef="InvokeCode_3" Language="CSharp">
+                                                                                <ui:InvokeCode.Arguments>
+                                                                                  <InArgument x:TypeArguments="x:String" x:Key="xpath">
+                                                                                    <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_115">valXpath</CSharpValue>
+                                                                                  </InArgument>
+                                                                                  <OutArgument x:TypeArguments="x:String" x:Key="xpathValidate">
+                                                                                    <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_26">xpathValidate</CSharpReference>
+                                                                                  </OutArgument>
+                                                                                </ui:InvokeCode.Arguments>
+                                                                              </ui:InvokeCode>
+                                                                              <uix:NSelectItem DisplayName="Select Item 'No Comestible'" sap:VirtualizedContainerService.HintSize="334,156" sap2010:WorkflowViewState.IdRef="NSelectItem_3" ScopeIdentifier="5de70876-f321-4f8e-a7c9-19e0c9e28ce9" Version="V1">
+                                                                                <uix:NSelectItem.Item>
+                                                                                  <InArgument x:TypeArguments="x:String">
+                                                                                    <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_116">valueId.ToString()</CSharpValue>
+                                                                                  </InArgument>
+                                                                                </uix:NSelectItem.Item>
+                                                                                <uix:NSelectItem.Items>
+                                                                                  <scg:List x:TypeArguments="x:String" Capacity="2">
+                                                                                    <x:String>Comestible</x:String>
+                                                                                    <x:String>No Comestible</x:String>
+                                                                                  </scg:List>
+                                                                                </uix:NSelectItem.Items>
+                                                                                <uix:NSelectItem.Target>
+                                                                                  <uix:TargetAnchorable BrowserURL="https://angularweb-app.herokuapp.com/newProduct/5" DesignTimeRectangle="361, 450, 130, 23" ElementType="DropDown" FriendlyName="'No Comestible'" FullSelectorArgument="&lt;webctrl tag='SELECT' /&gt;" Guid="5d29362a-3851-434f-9dd1-d6bb54e04579" ImageBase64="" InformativeScreenshot="958fe695539ae1035b8f69c270c9fa8f.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TdpAngular' /&gt;" SearchSteps="FuzzySelector" Visibility="Interactive">
+                                                                                    <uix:TargetAnchorable.FuzzySelectorArgument>
+                                                                                      <InArgument x:TypeArguments="x:String">
+                                                                                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_117">String.Format("&lt;webctrl css-selector='{0}' /&gt;", System.Security.SecurityElement.Escape(System.Net.WebUtility.HtmlDecode(xpathValidate)))</CSharpValue>
+                                                                                      </InArgument>
+                                                                                    </uix:TargetAnchorable.FuzzySelectorArgument>
+                                                                                  </uix:TargetAnchorable>
+                                                                                </uix:NSelectItem.Target>
+                                                                              </uix:NSelectItem>
+                                                                            </Sequence>
+                                                                          </If.Then>
+                                                                          <If.Else>
+                                                                            <Sequence sap2010:WorkflowViewState.IdRef="Sequence_50">
+                                                                              <sap:WorkflowViewStateService.ViewState>
+                                                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                                </scg:Dictionary>
+                                                                              </sap:WorkflowViewStateService.ViewState>
+                                                                            </Sequence>
+                                                                          </If.Else>
+                                                                        </If>
+                                                                      </Sequence>
+                                                                    </If.Else>
+                                                                  </If>
+                                                                </Sequence>
+                                                              </ui:IfElseIfBlock.Then>
+                                                            </ui:IfElseIfBlock>
+                                                            <ui:IfElseIfBlock BlockType="ElseIf">
+                                                              <ui:IfElseIfBlock.Condition>
+                                                                <InArgument x:TypeArguments="x:Boolean">
+                                                                  <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_147">action == "upload"</CSharpValue>
+                                                                </InArgument>
+                                                              </ui:IfElseIfBlock.Condition>
+                                                              <ui:IfElseIfBlock.Then>
+                                                                <Sequence DisplayName="Cargar el archivo indicado en Datos.xlsx" sap:VirtualizedContainerService.HintSize="476,819" sap2010:WorkflowViewState.IdRef="Sequence_52">
+                                                                  <Sequence.Variables><Variable x:TypeArguments="x:String" Name="uploadPath"/></Sequence.Variables><If><If.Condition><InArgument x:TypeArguments="x:Boolean"><CSharpValue x:TypeArguments="x:Boolean">!DictionaryData.ContainsKey(valueId)</CSharpValue></InArgument></If.Condition><If.Then><Throw><Throw.Exception><InArgument x:TypeArguments="s:Exception"><CSharpValue x:TypeArguments="s:Exception">new System.IO.InvalidDataException("Falta el dato de archivo para la carga: " + valueId)</CSharpValue></InArgument></Throw.Exception></Throw></If.Then></If><Assign><Assign.To><OutArgument x:TypeArguments="x:String"><CSharpReference x:TypeArguments="x:String">uploadPath</CSharpReference></OutArgument></Assign.To><Assign.Value><InArgument x:TypeArguments="x:String"><CSharpValue x:TypeArguments="x:String">System.IO.Path.GetFullPath(System.IO.Path.Combine(inputFolder, DictionaryData[valueId]))</CSharpValue></InArgument></Assign.Value></Assign><If><If.Condition><InArgument x:TypeArguments="x:Boolean"><CSharpValue x:TypeArguments="x:Boolean">!uploadPath.StartsWith(inputFolder + System.IO.Path.DirectorySeparatorChar, System.StringComparison.OrdinalIgnoreCase) || !System.IO.File.Exists(uploadPath)</CSharpValue></InArgument></If.Condition><If.Then><Throw><Throw.Exception><InArgument x:TypeArguments="s:Exception"><CSharpValue x:TypeArguments="s:Exception">new System.IO.InvalidDataException("El archivo indicado en Datos debe existir dentro de Input: " + DictionaryData[valueId])</CSharpValue></InArgument></Throw.Exception></Throw></If.Then></If><uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Enviar el archivo seleccionado al campo de carga" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="334,216" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="HardwareEvents" ScopeIdentifier="5de70876-f321-4f8e-a7c9-19e0c9e28ce9" Version="V1">
+                                                                            <uix:NTypeInto.Target>
+                                                                              <uix:TargetAnchorable ElementType="InputBox" FriendlyName="'Edit'" FullSelectorArgument="&lt;wnd ctrlid='1148' /&gt;&lt;wnd ctrlid='1148' /&gt;&lt;wnd ctrlid='1148' /&gt;" Guid="9ebe868d-c779-41b1-9d08-fafca0c74626" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' /&gt;" SearchSteps="Selector" Visibility="Interactive">
+                                                                                </uix:TargetAnchorable>
+                                                                            </uix:NTypeInto.Target>
+                                                                            <uix:NTypeInto.Text>
+                                                                              <InArgument x:TypeArguments="x:String">
+                                                                                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_149">uploadPath + "[k(enter)]"</CSharpValue>
+                                                                              </InArgument>
+                                                                            </uix:NTypeInto.Text>
+                                                                          </uix:NTypeInto>
+                                                                          </Sequence>
+                                                              </ui:IfElseIfBlock.Then>
+                                                            </ui:IfElseIfBlock>
+                                                            <ui:IfElseIfBlock BlockType="ElseIf">
+                                                              <ui:IfElseIfBlock.Condition>
+                                                                <InArgument x:TypeArguments="x:Boolean">
+                                                                  <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_144">action == "alert"</CSharpValue>
+                                                                </InArgument>
+                                                              </ui:IfElseIfBlock.Condition>
+                                                              <ui:IfElseIfBlock.Then>
+                                                                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="376,248" sap2010:WorkflowViewState.IdRef="Sequence_54">
+                                                                  <sap:WorkflowViewStateService.ViewState>
+                                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                    </scg:Dictionary>
+                                                                  </sap:WorkflowViewStateService.ViewState>
+                                                                  <uix:NClick ClickType="Single" DisplayName="Click 'Aceptar'" sap:VirtualizedContainerService.HintSize="334,156" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="5de70876-f321-4f8e-a7c9-19e0c9e28ce9" Version="V1">
+                                                                    <uix:NClick.Target>
+                                                                      <uix:TargetAnchorable DesignTimeRectangle="1101, 157, 75, 32" ElementType="Button" FriendlyName="'Aceptar'" FullSelectorArgument="&lt;ctrl name='* dice' role='dialog' /&gt;&lt;ctrl name='Aceptar' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='* dice' role='dialog' /&gt;&lt;ctrl name='Aceptar' role='push button' automationid='' check:fulltext='Aceptar' /&gt;" Guid="8e48aeb7-2c37-450f-8ab8-6140a1e6abec" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAE8AAAAkCAYAAADIB2cfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAOYSURBVGhD7Zq/axphGMfzpyREQ5Rcm9ThIEThikGIRAilYMHaWmjpYDlqIFWRcsFiIYs0cZCGDHYIYgaXumULGdzSJVs6ZUq7ZMv27fO898NLtSXpaajwDh+4e9/nffX9+LzPHfhOBIIKHAJzmA3O9e4lDsIL+XG3CXmzlrSHq8/xdvsYHw5+YOvrlcSCfbAX9sOe2FdPHjU80bcHDpRchz3Zu3MiEFCEUe4oH/xEIl3A/QeL19JToggv7Ic9sS/2NsEpmPt0LBpjj98QWbz7/M0xLbnC+y/fhRcWyPfsi72JbWvXOL7mQPdAiQknFO9IvmZf7ErIswPc15J+fncl5d0CKc8DUp4HpDwPSHkekPI8cAfyTpFe8mHSbyA3sH98Gb28eg3K0itoS0Ekdgb0D4nyTg2aWrvTH2jk8jb0CEL5UxTycUynjlAZEDMMjNIzTE7dbXaPWN4JkqE40nt03WhA9Reht3v9lb0m4pqK6SkfZrSP0Ftmu1GtIXwvSDKCCKzsIsft+02EKS5R6tCYBdEXSnZQ4nghjkqDhcjwVhfJxDJmRNsC1JQZa88Ty9SgBq1Y6/vcltHKE1u2gYK4P0NaCyJevTT7Wh1E/UGE8ycw2pco5Q282DfHzKuGJfICeiZiZqy1aIUl0A9QaZDEkA9q/kzM15d57TMUGtZn7behkew1FmXPkzlC2Y79R0YqL5fh7OllhCB1KLZuuZLFZKiGDSf+HAbJy70cMGalSX286AiSdff81Jfpiuv+bXsOPV+kWhvHPGUYzyOyzM7gIdTfEcrrIuGPYK16gXLLYmcXoakispQ5xiYt1snKHkLeo05/VohFWyXAatP/Iq+wvkzSaX5RJui7jJO8SrWI6b7XE66BPkQrF2YNpK1kb9ty/RA5yjwxbmoZCZIu5mkcIl05dxY9b203rpdh2vYxnovvt4okbx2vrbopspJqIseWtwwo4yRPTw3OIJEtVjtnoqZy8Xc/MC5RKBVFMRcPDC2LdJ1ql7XomL6LRe7zqwivn/Se3u0u1uh1iMeI2tZoI8oPHYqLbjbHK/OGzhAXPSykPA9IeR4YH3n/IVKeB6Q8D0h5HpDyPNAnbzagOMcIuEH+6T0Y95/e7Iu9yeMWN+DPxy1cB334GAEHyYM+/aw+LTjHUpyDPtzBFuURs5shjpiRL/bmyGPYKKekXQMlJuyDvbAf25Ujz4FS0ex0tUmEDyHsmhcFvwBWHNPTLhBVkwAAAABJRU5ErkJggg==" InformativeScreenshot="7f69987fa4b58806b13b0b01efe69fdb.png" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='*Google Chrome' /&gt;" SearchSteps="Selector, FuzzySelector, Image" Visibility="Interactive">
+                                                                        <uix:TargetAnchorable.Anchors>
+                                                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                                            <uix:Target DesignTimeRectangle="744, 157, 448, 48" FriendlyName="'Aceptar'" FullSelectorArgument="&lt;ctrl name='* dice' role='dialog' /&gt;&lt;ctrl idx='5' role='pane' /&gt;" FuzzySelectorArgument="&lt;ctrl name='* dice' role='dialog' /&gt;&lt;ctrl automationid='' role='pane' check:fulltext='Aceptar' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAcQAAAA0CAYAAAAUukiyAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAehSURBVHhe7dv/axx1Hsfx/CkNTaRZGq2md4slKay0BAyNhkOI0Ivm4I77IbJcCpqEICuRiD212OaH0l5tt8eVmkL3Co1w13hem8ajFo4GxfqFpFWj9qoi9Sd/e9/n/dmZ2cnMJ8nuJKRj9vnDo5+Znc9uw7vJ+5X37LbhwZ2PSnNLq7RkAACp0rJdtmW2u6/VOVsXUx/XtVppBmoWEogAkDLbvCB8bN+z8qfDs/Lyue/k4MWf4dF6aF20PlonrZerjtUiEAEgpbTJP50/7AwDLKV1WusUTSACQBqZfqyTjzb7sXPfS3ffsDz0yC733jqmddH6aJ20Xlo3175qEIgAkEJ6+2/wzVnb6Dufes4YkBeOzQUTEX6WF08v2LpoKOq51mstt00JRABIKf89Qz3W5h8OA5TpLwk6Oeux1itaw1oQiACQUn7TDx8jLlqrpAhEAEgpV8NHXLRWSRGIAJBSroaPuGitkiIQASClXA0fcdFaJUUgAkBKuRo+4qK1SopABICUcjV8xEVrlRSBCAAp5Wr4iIvWKikCEQBSytXwk/tY+tqbZEtzQQad13+5orVKikAEgJRyNfzEjk5Ia/sfJNeeke4jjuvrZOzIhOSyExsautFaJUUgAkBKuRp+Us/nd0vb0McyPNQlW/fPyLhjz3oojD4jWxo3dgqN1iopAhEAUsrV8JO5Ib1tXdJ3whwXi5JtHpF8qXJ9/MRZ6cplZWtjkzyQe0Xyk+XHC4cmpOPBjAm4jLQ8flwG9fEzZ6XD7OsenTLPedhea+udklHdb8OwKWAn0clr0tu9Vx6wjz0s2f3lvf7rdPZPSDbj7fW+nlpFa5UUgQgAKeVq+InY26VFGbbn89KXy0jXoXvla5NTsqc5Ix1DN6RQuiejQwX53Znyc3ZkC1443pV8/+7yZOkFWasGmwnV8aIJxrYmyQ7N29eLTYileRkuen/XmZLkTID2aPj5r9M/I2P+3oSitUqKQASAlHI1/CQG+3XKq0xu1v5pe9t0bHxAtrRNyPPB/kUpmEAc/L3jOY+fNdc0yHZL79Hw65tr/dfscfyW6aLkh0Yk194lO8wkqK9jp0F/0lyH9zOjtUqKQASAlHI1/Npdk+7m3dJz6K6MTXqOHJe2xhEZMBNe4SUTYMH0WGED8TdT8enNBpl3+9V7LL9CIA4f2GuC1Ly+vUVrvhYCEQBQK1fDr9X4oRHZGvuvFvqeYpPsGb9bfk+xsXLLdOzotAyaCdE+r3GvdJsgta9TnJa+8cUgyHZ4tzr1/ceO5ox06mvp+cERE4gH5I/e+5B2euwtB+vYwYK0EogAgFq5Gn6t8vvdk56d6rzHdWLMZfUDMuEP1dyT4dER+4EX+6Ga3ID0Hb0XBFln/rjs0mvNWek4cKPyqdXSNelpL38Qx75XWCzJHv1gjtm356WzTIgAgNq5Gv59t45Btl6itUqKQASAlHI1/PuOQAQAbDRXw7/v6iEQF27flNKFSecmAMDGczV8xEVrlZRmoGYhgQgAKeNq+IiL1iopAhEAUsrV8BEXrVVSQSDeuv0JgQgAKeJq+IiL1iopzcBbTIgAkD6uho+4aK2SCiZEAhEA0mNbS6uMnfs+aPIvnl4Imj4qXjg2Jw89sssea720btFaVotABIAU2tayXQbfnLWNvvOp54wB2/zDYVDv9JcErUt337A913pp3Vz1rAaBCABpZCadx/Y9axv9y+e+s41fJyHn3jq277fDtj5aJ62X1s21rxoEIgCklE47T+cPBxMRlqd1Wst0qEoX3iYQASCNtMErnXz0dqD/niLKtB5aF62PXytXHavFhAgAadfih6PjWh3TetgQXKe6EIgAABhLAvH8hbedmwAA2OzO/533EAEAiN4yZUIEANQnvUvKhAgAqHvBhDhv/tD7p65NAABsdpqBmoVMiACAusaECACAwYQIAIARTIj6BxMiAKBeaQbaQLz1xSdy8Z2StO38tXMjAACblWbfxXfOi2Zhw+2vPpV/Tk/JE0886dwMAMBmpdmnGXj7y0+l4cvFz+X6f2fltTcOOjcDALBZafZpBmoWNix+My83P5uTf1y6KH9+/VV5sqdHdv4q63wiAAC/dJpxmnWaeZfenbIZ+PW3C9Jw94ev7MdN5z68Lldmp+2nbf76t5Py1qljKzoZXYvlY7tW4VTxeLAm85fQunbFFVbrdOjYnp8IrUbi9S3HaoRXX/R8Q5y062lvLZ+f9M6rW6tzaoUVm8Nq/866Lq/a77fKWvn+raz30XI/z+Gff3ucZNW+5K3Bucf0rtV6nK5rE+3Jfp+uTjQT/JxYViRzXJm0Es04zTrNPM2+hS9uyv9MFjb8+NMd+ebOLfls/iO58eEH8oEZHa/+5z2z8V25PHNJLl+dNvy1eleumud7axIzobUq5uvV9Wqw/ss+pmsy74XWJP4dWtfismONm42u7y9/bpnz9V2vLL/6ZkPHkfP317CWzXjnM8F5ZfVFz1Gb5epbXlf7d1p1XeH7o3y+yveZXY11Wpf83PirsdK6lOvnN6loT/H7TK3CvS0Jr7f6PTbUe6sR7e1+v1/d0kwJZ011vAwzmabZphmnWTf30XWbfZqBP/50R/4P/Bf77PeYkh8AAAAASUVORK5CYII=" SearchSteps="Selector, FuzzySelector, Image"/>
+                                                                          </scg:List>
+                                                                        </uix:TargetAnchorable.Anchors>
+                                                                      </uix:TargetAnchorable>
+                                                                    </uix:NClick.Target>
+                                                                  </uix:NClick>
+                                                                </Sequence>
+                                                              </ui:IfElseIfBlock.Then>
+                                                            </ui:IfElseIfBlock>
+                                                          </sc:BindingList>
+                                                        </ui:IfElseIf.ConditionBlocks>
+                                                        <sap:WorkflowViewStateService.ViewState>
+                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                          </scg:Dictionary>
+                                                        </sap:WorkflowViewStateService.ViewState>
+                                                      </ui:IfElseIf>
+                                                      <ui:LogMessage DisplayName="Registro del robot" Level="Info"><ui:LogMessage.Message><InArgument x:TypeArguments="x:Object"><CSharpValue x:TypeArguments="x:Object">"RPA_EXCEL ACTION_COMPLETED id=" + charvar.ByField["ID"].ToString() + " criterio=" + HU</CSharpValue></InArgument></ui:LogMessage.Message></ui:LogMessage><If sap:VirtualizedContainerService.HintSize="554,967" sap2010:WorkflowViewState.IdRef="If_7">
+                                                        <If.Condition>
+                                                          <InArgument x:TypeArguments="x:Boolean">
+                                                            <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_136">screenshot == 1.ToString() || screenshot == "TRUE" || screenshot == "true" || screenshot == "Si" || screenshot == "SI"</CSharpValue>
+                                                          </InArgument>
+                                                        </If.Condition>
+                                                        <If.Then>
+                                                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="552,813" sap2010:WorkflowViewState.IdRef="Sequence_26">
+                                                            <sap:WorkflowViewStateService.ViewState>
+                                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                              </scg:Dictionary>
+                                                            </sap:WorkflowViewStateService.ViewState>
+                                                            <uix:NTakeScreenshot DisplayName="Take Screenshot" FileName="screenshot.png" FileNameMode="Index" sap:VirtualizedContainerService.HintSize="510,138" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_1" SaveScreenshotTo="Clipboard" ScopeIdentifier="5de70876-f321-4f8e-a7c9-19e0c9e28ce9" Version="V1"/>
+                                                            <p:WordApplicationScope DisplayName="Word Application Scope" sap:VirtualizedContainerService.HintSize="510,543" sap2010:WorkflowViewState.IdRef="WordApplicationScope_1">
+                                                              <p:WordApplicationScope.Body>
+                                                                <ActivityAction x:TypeArguments="ui:WordDocument">
+                                                                  <ActivityAction.Argument>
+                                                                    <DelegateInArgument x:TypeArguments="ui:WordDocument" Name="WordDocumentScope"/>
+                                                                  </ActivityAction.Argument>
+                                                                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="476,434" sap2010:WorkflowViewState.IdRef="Sequence_28">
+                                                                    <sap:WorkflowViewStateService.ViewState>
+                                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                      </scg:Dictionary>
+                                                                    </sap:WorkflowViewStateService.ViewState>
+                                                                    <p:WordAppendText DisplayName="Append Text" sap:VirtualizedContainerService.HintSize="434,104" sap2010:WorkflowViewState.IdRef="WordAppendText_1">
+                                                                      <p:WordAppendText.Text>
+                                                                        <InArgument x:TypeArguments="x:String">
+                                                                          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_141">"\fEvidencia de ejecucion " + HU + "\nWeb " + varURL + "\nFecha " + System.DateTimeOffset.Now.ToString("yyyy-MM-dd HH:mm:ss zzz") + "\nCriterio de Aceptacion: " + critAceptacion</CSharpValue>
+                                                                        </InArgument>
+                                                                      </p:WordAppendText.Text>
+                                                                    </p:WordAppendText>
+                                                                    <p:WordPasteFromClipboard Found="{x:Null}" Text="{x:Null}" DisplayName="Paste Chart/Picture into Document" sap:VirtualizedContainerService.HintSize="434,198" sap2010:WorkflowViewState.IdRef="WordPasteFromClipboard_1" PasteOption="Picture" PasteRelativeTo="Document" Position="End"/>
+                                                                  </Sequence>
+                                                                </ActivityAction>
+                                                              </p:WordApplicationScope.Body>
+                                                            <p:WordApplicationScope.FilePath><InArgument x:TypeArguments="x:String"><CSharpValue x:TypeArguments="x:String">wordPath</CSharpValue></InArgument></p:WordApplicationScope.FilePath></p:WordApplicationScope>
+                                                          </Sequence>
+                                                        </If.Then>
+                                                        <If.Else>
+                                                          <Sequence DisplayName="Else" sap2010:WorkflowViewState.IdRef="Sequence_27">
+                                                            <sap:WorkflowViewStateService.ViewState>
+                                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                              </scg:Dictionary>
+                                                            </sap:WorkflowViewStateService.ViewState>
+                                                          </Sequence>
+                                                        </If.Else>
+                                                      </If>
+                                                    </Sequence>
+                                                  </ActivityAction>
+                                                </ueab:ExcelForEachRowX.Body>
+                                                <ueab:ExcelForEachRowX.Range>
+                                                  <InArgument x:TypeArguments="ue:IReadRangeRef">
+                                                    <CSharpValue x:TypeArguments="ue:IReadRangeRef" sap2010:WorkflowViewState.IdRef="CSharpValue`1_130">Excel.Table["CARACTERISTICAS"]</CSharpValue>
+                                                  </InArgument>
+                                                </ueab:ExcelForEachRowX.Range>
+                                              </ueab:ExcelForEachRowX>
+                                            </Sequence>
+                                          </ActivityAction>
+                                        </ueab:ExcelApplicationCard.Body>
+                                      <ueab:ExcelApplicationCard.WorkbookPath><InArgument x:TypeArguments="x:String"><CSharpValue x:TypeArguments="x:String">System.IO.Path.Combine(workingFolder, System.IO.Path.GetFileName(workingFolder) + "-Automatizacion.xlsx")</CSharpValue></InArgument></ueab:ExcelApplicationCard.WorkbookPath></ueab:ExcelApplicationCard>
+                                    </Sequence>
+                                  </ActivityAction>
+                                </ueab:ExcelProcessScopeX.Body>
+                              </ueab:ExcelProcessScopeX>
+                            </Sequence>
+                          </ActivityAction>
+                        </uix:NApplicationCard.Body>
+                        <uix:NApplicationCard.TargetApp>
+                          <uix:TargetApp Area="953, 0, 974, 1057" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAaXSURBVFhH1ZZtbFRlFsfnEyKKjoKiInRooW/TTu9MW3lpaW87hb4hLfBl3WwXTTSriQaN2V3Xt4IxJhplWgoU+kKLoGyWIChqVhY6tLyK7vbLGokmjkBb2ipzS5EEuHee4/8597mdVirBtw+e5JdzztNnzu95bjqT6/rdRETX3N+UzNMHS3JDA8U53YPFOQYQCmMwmBPuL84J9Qazq9VHfp2QYghrB4qyo44QPaEXkv6ibBrQZc6hfs7ZMkcG9EDtWV3zqDE/LwaDuasgMRwRSzizhM6OEODMa4UBYfeg0P/V2QJtpRr30wI3DUkRD1bCfgzv122BrCFjYZ/MBf5R2U+9BTZ9TCCkxl5fQNA2cgu+icQW8EAIkFkke0dmo1HvQo16ALLozc8Sqm5T468d8rTOLRwBy9RwR9gnhzuSuNDOUpqfNZLPgJ48nzid57v2k+jRAw/yDRyBlKnBUiSH9+THBTwYfU+e3fNanm8MkDIja/N9q5RubGg7qj0ng/6IcxNbYt+Ih4+S9Jbl07mXX6DzrY3MUMNTNPRqJRlr/GS8BNZoQtZDnDXZqzVNDL2iGdStuZU2HoEdy2tXPxNUt8oSZ/Js6ZkFPiHX5Oml+OKH79KPhfhmL1ndS8j6OJvM436yjgdQ+4WFOqaydVwT5jFttdLGI/D2skjgrWXUWZVrPzIpRj69IFMi+laUkdnXy6K93Zfp0fbvqKpumJH13u4r/De61ItDVEjRWI5ljcq+6JinoL21rMq/vZokNa+VOlI6PT9TnJqfSb3LS1neZ8ToL23fUU7t0Lj8sfEC7+FDfJInRRBKMq/CPJShKz0OsLW6Lmt7ldAk26rogxW5dGpehmBwgAvv7+HLPdA4TNkvGlcDuVM/suUC7xWDeyDyCuuol0Y4JnM6EzuaFv9GQBrOerOKst5cShryog0V9FmhjyJzvXSmejEPfO9/l8kPgf8Fm4CsgZMdZC/3yrBO3CfMo2kQjiYVh0ql2JG0bqV3uXxblxq+rfcTMvnakcErj+dT5L50MfDXJ3jYw7iZBvFYouNg8F4ZsS+fgTAFwmSbIwxJzCPJhtK7XJntSwiIzDbOzLzNFfT/fK8wmtbzsPI3hijr+ejVQPjDvuz1If5M7HQ9ZHPIPDybLAnq0VnpXa4MiDPaKgXndpW3VNKqvxdSdHMDDyvF0EwIRuP7Qe8g98qIncIBDidBmCisw7Nw+yQcJhFrNkrvcnlbK6PeLRXCC6m3tQIgc18h9jet4WEPtQxTxnPnrouHWs7zZ2KfPyLF+I/3QOhBzRkkoE6IKj0O0FLRnd5STuktFZSOA3CNnNZaLv6wdqmQw3b/9xJ5MTz92XN2BjJ70TtrspZ5D/bKsE4sgGymsA7NFOahmYSsmIG1GWGld7nSmstDgNKayxTllNpcJpx+9xf7+RArm89TmhKmPfutQtZxljXYj18M7JQiMrvuZaxD00W8vpdiXdPjX8PUxjI9tblUpDZBCGROaUK/uRR1KeW2r6Ce4X7qicZYkPqPb8flzzig3DN8ET9EJ+ZCeA9ZXfcIq+tuYXbeTQ5YIzoyrUrpXS5Pm+5O2bzYSIEQmVI2AbsWkmRQ9HaNkIeQ8c6nl6imaYiKX40yNRC/ox673LNr32II74IsjtU1DWvTOMc6p32l1PGApDYZ4uTGRcR50yLBdaOqQdH2Gtp1ch+LxotdJz+ipdsrIbyTLMhkdrBkPniHnTun1iptPDwh3T1nY4kxZ+MiYiAfqbkvEbM3lghZ69v+RI/9e7WoP7GV1oG/HXiNAq3V2FdCO/fgR+bg1HGxDk4RIELhu8Z/WYXgydkbSsgmaGdIkzYEhV0HVR0kJzv7ktYH6YH2uZDcLsyDt0PocJvdh2/D39zC6pxy7ZfU2etLQnJYUkMxD7UpFomj+kT0WOM9vK44te9O3NAtzLAbQsmtDNY4x8Lu63s5TWoItsvBietsQWJDEQ4AZL+uiGZxX8yZa6w/vc1HZsctZIVvwQEmC7NjMurJAj3nK+HJ1/dS6kRifVHdrHrI1unCA7geQcd6vF+4KY++/mgKDnDzGKyOm4QkFr75p72WO+Gp11cm1BVGPHU6oRYK1IUiAThrzf/Cb3vHJEgn2fnAjTYdk4wrB256UI37eYFvhweS2oRQYQSQA9Y5522cJ2zhRLIkHRMhnhBFv5rC7qtfPn9JzFi7sGrGGwUhiMMz1xYYQPxz53TIJxjm/gnd5oEbQuZ/Juq/uvi3C5fre3NPTn98OIE0AAAAAElFTkSuQmCC" InformativeScreenshot="c6ffb12c3d16a271fa6e8434dd4e9eb5.png" Selector="&lt;html app='chrome.exe' title='Nueva pestaña' /&gt;" Url="chrome://newtab/"/>
+                        </uix:NApplicationCard.TargetApp>
+                      </uix:NApplicationCard>
+                    </Sequence>
+                  </ActivityAction>
+                </ueab:ExcelProcessScopeX.Body>
+              </ueab:ExcelProcessScopeX>
+            </Sequence>
+          </Sequence>
+          <p:WordApplicationScope DisplayName="Word Application Scope" sap:VirtualizedContainerService.HintSize="502,349" sap2010:WorkflowViewState.IdRef="WordApplicationScope_2">
+            <p:WordApplicationScope.Body>
+              <ActivityAction x:TypeArguments="ui:WordDocument">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="ui:WordDocument" Name="WordDocumentScope"/>
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="468,203" sap2010:WorkflowViewState.IdRef="Sequence_31">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <p:WordExportToPdf DisplayName="Save Document as PDF" sap:VirtualizedContainerService.HintSize="434,139" sap2010:WorkflowViewState.IdRef="WordExportToPdf_1" ReplaceExisting="False"><p:WordExportToPdf.FilePath><InArgument x:TypeArguments="x:String"><CSharpValue x:TypeArguments="x:String">pdfPath</CSharpValue></InArgument></p:WordExportToPdf.FilePath></p:WordExportToPdf>
+                </Sequence>
+              </ActivityAction>
+            </p:WordApplicationScope.Body>
+          <p:WordApplicationScope.FilePath><InArgument x:TypeArguments="x:String"><CSharpValue x:TypeArguments="x:String">wordPath</CSharpValue></InArgument></p:WordApplicationScope.FilePath></p:WordApplicationScope>
+          <ui:LogMessage DisplayName="Registro del robot" Level="Info"><ui:LogMessage.Message><InArgument x:TypeArguments="x:Object"><CSharpValue x:TypeArguments="x:Object">"RPA_EXCEL RUN_COMPLETED. Las capturas requieren contrastar el resultado esperado." + " Output=" + runFolder</CSharpValue></InArgument></ui:LogMessage.Message></ui:LogMessage>
+        </Sequence>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="ui:BusinessRuleException" sap:VirtualizedContainerService.HintSize="556,21" sap2010:WorkflowViewState.IdRef="Catch`1_6">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ActivityAction x:TypeArguments="ui:BusinessRuleException">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="ui:BusinessRuleException" Name="exception"/>
+            </ActivityAction.Argument>
+            <Sequence><ui:LogMessage DisplayName="Registro del robot" Level="Error"><ui:LogMessage.Message><InArgument x:TypeArguments="x:Object"><CSharpValue x:TypeArguments="x:Object">"RPA_EXCEL RUN_FAILED " + exception.Message</CSharpValue></InArgument></ui:LogMessage.Message></ui:LogMessage><Rethrow/></Sequence>
+          </ActivityAction>
+        </Catch>
+        <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="556,21" sap2010:WorkflowViewState.IdRef="Catch`1_7">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ActivityAction x:TypeArguments="s:Exception">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception"/>
+            </ActivityAction.Argument>
+            <Sequence><ui:LogMessage DisplayName="Registro del robot" Level="Error"><ui:LogMessage.Message><InArgument x:TypeArguments="x:Object"><CSharpValue x:TypeArguments="x:Object">"RPA_EXCEL RUN_FAILED " + exception.Message</CSharpValue></InArgument></ui:LogMessage.Message></ui:LogMessage><Rethrow/></Sequence>
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+      <TryCatch.Finally>
+        <Sequence DisplayName="Finalmente" sap:VirtualizedContainerService.HintSize="536,94" sap2010:WorkflowViewState.IdRef="Sequence_55">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        <ui:InvokeCode Language="CSharp" DisplayName="Retirar copias de trabajo" Code="if (!string.IsNullOrEmpty(working) &amp;&amp; System.IO.Directory.Exists(working)) System.IO.Directory.Delete(working, true);"><ui:InvokeCode.Arguments><InArgument x:TypeArguments="x:String" x:Key="working"><CSharpValue x:TypeArguments="x:String">workingFolder</CSharpValue></InArgument></ui:InvokeCode.Arguments></ui:InvokeCode></Sequence>
+      </TryCatch.Finally>
+    </TryCatch>
+  </Sequence>
+</Activity>
