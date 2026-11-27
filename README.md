@@ -60,3 +60,10 @@ Las acciones del flujo son `click`, `input`, `select`, `delay`, `upload` y `aler
 Con **Main.xaml** abierto, despliega el botón ▶ de Studio y elige **Ejecutar archivo**. Mantén el equipo desbloqueado durante la navegación y la captura.
 
 En **`Output/<fecha-hora-id>/`** encontrarás **`Automatizacion.docx`** y, al finalizar, **`Automatizacion.pdf`**. Cada captura incluye el paso y su resultado esperado. Compara la captura con lo esperado para registrar el resultado de la prueba. Si la ejecución se interrumpe, el panel **Salida** de Studio muestra el paso en curso y el mensaje de error. Cada ejecución crea una carpeta propia.
+
+
+## Validación técnica
+
+El 26 de noviembre de 2026 se ejecutaron los ejemplos de Angular y React con UiPath. Ambos completaron el acceso, cargaron los dos productos de `Importacion.xlsx` y generaron Word y PDF.
+
+También se abrió el mismo proyecto en Studio contra un formulario local distinto. Se cambiaron `Automatizacion.xlsx` y `Datos.xlsx`. El robot usó un XPath con índice para escribir en el segundo campo, pulsó el botón indicado por ID y capturó la confirmación en el informe de `Output`.
